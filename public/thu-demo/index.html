@@ -1,0 +1,2071 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#340912" />
+    <meta
+      name="description"
+      content="Bản mẫu trải nghiệm mở thư từ Acta. Tên và nội dung chỉ dùng để minh họa."
+    />
+    <title>Đại tiệc Acta · Thư mời</title>
+    <link rel="preload" as="image" href="./motion/curtain-velvet-v1.webp" />
+    <link rel="stylesheet" href="./letter-transition.css?v=31234ac883" />
+    <style>
+      @font-face {
+        font-family: 'Letter Serif';
+        src: url('./fonts/noto-serif-regular.ttf') format('truetype');
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Letter Serif';
+        src: url('./fonts/noto-serif-italic.ttf') format('truetype');
+        font-style: italic;
+        font-weight: 400;
+        font-display: swap;
+      }
+      :root {
+        color-scheme: light;
+        --desk: #edf0e8;
+        --ink: #214337;
+        --muted: #59675e;
+        --paper: #fffaf0;
+        --green: #284f40;
+        --wax: #be592f;
+        --line: #cad0c5;
+        --serif: 'Letter Serif', Georgia, 'Times New Roman', serif;
+        --sans: Arial, Helvetica, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--desk);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      button,
+      select {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #a34321;
+        outline-offset: 6px;
+      }
+      button:disabled {
+        cursor: wait;
+      }
+      button,
+      select {
+        -webkit-tap-highlight-color: transparent;
+      }
+      button:active {
+        filter: brightness(0.94);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .texture {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+        opacity: 0.045;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' opacity='.5' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+      }
+      .shell {
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        position: relative;
+      }
+      .shell::before {
+        content: '';
+        position: absolute;
+        width: 70vw;
+        height: 70vw;
+        max-width: 1000px;
+        max-height: 1000px;
+        top: 5%;
+        left: -45%;
+        border: 1px solid #d7ddcf;
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      .shell::after {
+        content: '';
+        position: absolute;
+        width: 70vw;
+        height: 70vw;
+        max-width: 1000px;
+        max-height: 1000px;
+        top: 20%;
+        right: -46%;
+        border: 1px solid #d7ddcf;
+        border-radius: 50%;
+        pointer-events: none;
+      }
+      header {
+        position: relative;
+        z-index: 2;
+        margin: 0 5vw;
+        padding: 27px 0 22px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+      .wordmark {
+        font-family: var(--serif);
+        font-size: 33px;
+        letter-spacing: 0.045em;
+        font-weight: bold;
+        line-height: 1;
+      }
+      .header-note {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .header-note svg {
+        width: 19px;
+        height: 19px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.3;
+      }
+      main {
+        position: relative;
+        z-index: 1;
+        flex: 1;
+        display: grid;
+        align-items: center;
+        justify-items: center;
+        padding: 44px 24px 35px;
+      }
+      .intro {
+        text-align: center;
+        width: 100%;
+        max-width: 780px;
+      }
+      .from {
+        font-size: 14px;
+        color: var(--muted);
+        margin: 0 0 19px;
+      }
+      .intro h1 {
+        font-family: var(--serif);
+        font-size: clamp(36px, 4.5vw, 62px);
+        line-height: 1.13;
+        font-weight: 400;
+        letter-spacing: -0.045em;
+        margin: 0;
+      }
+      .intro h1 span {
+        display: block;
+      }
+      .intro-sub {
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--muted);
+        margin: 20px 0 0;
+      }
+      .envelope-area {
+        position: relative;
+        width: min(100%, 490px);
+        margin: 65px auto 0;
+        padding: 0 0 8px;
+        perspective: 1400px;
+      }
+      .envelope {
+        position: relative;
+        aspect-ratio: 1.56;
+        width: 100%;
+        border-radius: 3px;
+        background: #2b5143;
+        isolation: isolate;
+        box-shadow:
+          0 24px 33px -18px #193b3866,
+          0 4px 10px #193b3820;
+        transform: rotate(-3deg);
+        transition: transform 0.5s ease;
+      }
+      .envelope-back {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(145deg, #2d5645, #204334);
+        border-radius: 3px;
+      }
+      .inside-paper {
+        position: absolute;
+        inset: 16px 20px 14px;
+        background: var(--paper);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        z-index: 1;
+        box-shadow: 0 0 5px #0002;
+        transition:
+          transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0.75s,
+          opacity 0.4s 1.4s;
+      }
+      .inside-paper strong {
+        font-family: var(--serif);
+        font-size: 28px;
+        font-weight: 400;
+      }
+      .inside-paper span {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .folds {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        overflow: hidden;
+        border-radius: 3px;
+        pointer-events: none;
+      }
+      .fold-left {
+        position: absolute;
+        inset: 0;
+        background: #38634f;
+        clip-path: polygon(0 0, 55% 55%, 0 100%);
+        filter: drop-shadow(1px 0 1px #102f3433);
+      }
+      .fold-right {
+        position: absolute;
+        inset: 0;
+        background: #315b48;
+        clip-path: polygon(100% 0, 45% 55%, 100% 100%);
+      }
+      .fold-bottom {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(160deg, #406f57, #2c5140);
+        clip-path: polygon(0 100%, 0 98%, 50% 43%, 100% 98%, 100% 100%);
+      }
+      .fold-bottom::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border: 1px solid #a0ba8a28;
+      }
+      .flap {
+        position: absolute;
+        inset: 0;
+        z-index: 4;
+        transform-origin: top;
+        transform-style: preserve-3d;
+        transition: transform 1s cubic-bezier(0.45, 0.05, 0.2, 1) 0.3s;
+        filter: drop-shadow(0 3px 2px #15352e44);
+        pointer-events: none;
+      }
+      .flap::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(165deg, #426e55, #315840);
+        clip-path: polygon(0 0, 100% 0, 50% 57%);
+      }
+      .flap::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(150deg, #426e55, #30563f);
+        clip-path: polygon(1% 0, 99% 0, 50% 55.5%);
+        backface-visibility: hidden;
+      }
+      .seal-button {
+        position: absolute;
+        left: 50%;
+        top: 47%;
+        width: 90px;
+        height: 90px;
+        transform: translate(-50%, -50%);
+        z-index: 5;
+        border: 0;
+        background: transparent;
+        padding: 0;
+        border-radius: 50%;
+        transition:
+          opacity 0.35s,
+          transform 0.5s;
+      }
+      .wax {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(
+          ellipse at 32% 25%,
+          #db8751 0,
+          #bc5d32 55%,
+          #8d3c21 100%
+        );
+        border-radius: 46% 54% 48% 52% / 54% 47% 53% 46%;
+        box-shadow:
+          2px 6px 10px #132c3855,
+          inset 2px 3px 3px #ffd69b77,
+          inset -2px -3px 3px #74382088;
+        position: relative;
+      }
+      .wax::before {
+        content: '';
+        position: absolute;
+        inset: 9px;
+        border: 1px solid #7a3e23;
+        border-radius: 50%;
+        box-shadow:
+          inset 1px 1px 3px #7f381c99,
+          1px 1px 1px #f5b48288;
+      }
+      .wax-letter {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 40px;
+        color: #f2c497;
+        text-shadow: 0 1px 1px #7f3c24;
+        transform: rotate(3deg);
+      }
+      .seal-button:hover .wax {
+        filter: brightness(1.1);
+      }
+      .recipient {
+        position: absolute;
+        left: 8%;
+        right: 8%;
+        bottom: 9%;
+        z-index: 3;
+        text-align: left;
+        color: #f2edda;
+        pointer-events: none;
+      }
+      .recipient small {
+        display: block;
+        font-size: 11px;
+        margin-bottom: 7px;
+        color: #d3dec8;
+      }
+      .recipient strong {
+        display: block;
+        font-family: var(--serif);
+        font-size: clamp(20px, 4.8vw, 26px);
+        font-weight: 400;
+        overflow-wrap: anywhere;
+      }
+      .postmark {
+        position: absolute;
+        top: 14%;
+        right: 7%;
+        width: 58px;
+        height: 67px;
+        border: 1px solid #a8bf9977;
+        display: grid;
+        place-items: center;
+        color: #d4dfc5;
+        transform: rotate(7deg);
+        z-index: 3;
+        font-family: var(--serif);
+        font-size: 12px;
+      }
+      .postmark::before {
+        content: '';
+        position: absolute;
+        inset: 5px;
+        border: 1px solid #a8bf9955;
+      }
+      .postmark svg {
+        width: 27px;
+        height: 27px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1;
+      }
+      .open-cta {
+        border: 0;
+        background: transparent;
+        color: var(--ink);
+        font-size: 14px;
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        min-height: 48px;
+        padding: 12px 18px;
+        margin-top: 23px;
+      }
+      .open-cta svg {
+        width: 19px;
+        height: 19px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.3;
+      }
+      .open-cta span {
+        border-bottom: 1px solid #7a8a7955;
+        padding-bottom: 4px;
+      }
+      .hint {
+        font-size: 12px;
+        color: var(--muted);
+        margin: 3px 0 0;
+      }
+      .opening .envelope {
+        transform: rotate(0);
+      }
+      .opening .seal-button {
+        opacity: 0;
+        transform: translate(-50%, -35%) rotate(18deg);
+        pointer-events: none;
+      }
+      .opening .flap {
+        transform: rotateX(180deg);
+        z-index: 0;
+      }
+      .opening .inside-paper {
+        transform: translateY(-54%);
+      }
+      .opening .open-cta {
+        opacity: 0.5;
+      }
+      .opening .recipient,
+      .opening .postmark {
+        transition: opacity 0.3s;
+        opacity: 0.6;
+      }
+      .letter-view {
+        width: min(100%, 680px);
+        padding: 0 0 10px;
+      }
+      .letter-paper {
+        position: relative;
+        isolation: isolate;
+        background: var(--paper);
+        padding: 49px 58px 42px;
+        box-shadow:
+          0 15px 60px -25px #25433755,
+          0 1px 2px #25433711;
+        border: 1px solid #dddcca;
+        animation: paper-arrive 0.8s cubic-bezier(0.15, 0.8, 0.2, 1) both;
+      }
+      .letter-paper::after {
+        content: '';
+        position: absolute;
+        inset: 12px;
+        border: 1px solid #d9d9c5;
+        z-index: -1;
+        pointer-events: none;
+      }
+      .letter-masthead {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #dddcca;
+        padding-bottom: 23px;
+        gap: 15px;
+      }
+      .letter-masthead .wordmark {
+        font-size: 28px;
+      }
+      .letter-masthead span:last-child {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .letter-greeting {
+        font-family: var(--serif);
+        font-size: 22px;
+        line-height: 1.5;
+        margin: 34px 0 15px;
+        overflow-wrap: anywhere;
+      }
+      .letter-paper h2 {
+        font-family: var(--serif);
+        font-size: clamp(33px, 4vw, 47px);
+        font-weight: 400;
+        line-height: 1.16;
+        letter-spacing: -0.035em;
+        margin: 0 0 27px;
+        outline-offset: 8px;
+      }
+      .letter-copy {
+        font-family: var(--serif);
+        font-size: 18px;
+        line-height: 1.85;
+        color: #3d4a3f;
+      }
+      .letter-copy p {
+        margin: 0 0 19px;
+      }
+      .letter-copy blockquote {
+        border-left: 2px solid #c9754d;
+        margin: 29px 0;
+        padding: 0 0 0 22px;
+        font-style: italic;
+        color: var(--ink);
+        font-size: 22px;
+        line-height: 1.6;
+      }
+      .signoff {
+        margin-top: 29px;
+        font-size: 14px;
+        line-height: 1.8;
+        color: var(--muted);
+      }
+      .signature {
+        font-family: var(--serif);
+        font-size: 31px;
+        font-style: italic;
+        color: var(--ink);
+        margin-top: 7px;
+      }
+      .letter-bottom {
+        border-top: 1px solid #dddcca;
+        margin-top: 28px;
+        padding-top: 18px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .letter-bottom svg {
+        width: 17px;
+        height: 17px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.4;
+        flex-shrink: 0;
+      }
+      .reading-actions {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-top: 23px;
+      }
+      .text-button {
+        min-height: 44px;
+        border: 1px solid #a8b4a4;
+        background: transparent;
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 10px 21px;
+        font-size: 13px;
+      }
+      .text-button:hover {
+        background: #dfe5d8;
+      }
+      .thanks-message {
+        font-family: var(--serif);
+        font-size: 18px;
+        align-self: center;
+        margin: 0;
+        text-align: center;
+      }
+      footer {
+        position: relative;
+        z-index: 2;
+        margin: 0 5vw;
+        border-top: 1px solid var(--line);
+        padding: 17px 0 max(20px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        flex-wrap: wrap;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      .demo-controls {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .demo-controls label {
+        font-size: 12px;
+      }
+      .demo-controls select {
+        border: 1px solid #aab6a5;
+        background: #f7f8f2;
+        color: var(--ink);
+        border-radius: 5px;
+        min-height: 44px;
+        max-width: 100%;
+        padding: 8px 30px 8px 10px;
+        font-size: 14px;
+      }
+      .demo-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        line-height: 1.6;
+      }
+      .demo-label::before {
+        content: '';
+        width: 5px;
+        height: 5px;
+        background: var(--wax);
+        border-radius: 50%;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      noscript p {
+        text-align: center;
+        padding: 20px;
+        background: var(--paper);
+      }
+      @keyframes paper-arrive {
+        from {
+          opacity: 0;
+          transform: translateY(35px) rotate(-1deg);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) rotate(0);
+        }
+      }
+      @media (min-width: 1000px) {
+        main {
+          padding: 65px 5vw;
+        }
+        .intro {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 64px;
+          align-items: center;
+          max-width: 1100px;
+          text-align: left;
+        }
+        .intro h1 {
+          font-size: clamp(42px, 4.3vw, 61px);
+          line-height: 1.25;
+        }
+        .intro-sub {
+          margin-top: 25px;
+          line-height: 1.9;
+        }
+        .envelope-interaction {
+          text-align: center;
+        }
+        .envelope-area {
+          margin-top: 20px;
+        }
+        .letter-view {
+          padding-top: 4px;
+        }
+        .reading main {
+          padding-top: 36px;
+          padding-bottom: 36px;
+        }
+      }
+      @media (max-width: 600px) {
+        header {
+          padding: 23px 0 20px;
+          margin: 0 23px;
+        }
+        .wordmark {
+          font-size: 29px;
+        }
+        .header-note {
+          font-size: 12px;
+          gap: 7px;
+        }
+        main {
+          padding: 38px 24px 30px;
+        }
+        .intro h1 {
+          font-size: 39px;
+        }
+        .intro-sub {
+          max-width: 275px;
+          margin: 17px auto 0;
+          font-size: 14px;
+        }
+        .from {
+          margin-bottom: 16px;
+          font-size: 13px;
+        }
+        .envelope-area {
+          margin-top: 57px;
+          max-width: 390px;
+        }
+        .envelope {
+          aspect-ratio: 1.4;
+        }
+        .seal-button {
+          width: 74px;
+          height: 74px;
+          top: 46%;
+        }
+        .wax-letter {
+          font-size: 34px;
+        }
+        .recipient {
+          bottom: 10%;
+          left: 8%;
+        }
+        .recipient small {
+          font-size: 11px;
+        }
+        .recipient strong {
+          font-size: 23px;
+        }
+        .postmark {
+          width: 44px;
+          height: 52px;
+          top: 12%;
+          right: 7%;
+        }
+        .postmark svg {
+          width: 22px;
+          height: 22px;
+        }
+        .open-cta {
+          margin-top: 21px;
+        }
+        .letter-paper {
+          padding: 32px 29px 30px;
+        }
+        .letter-paper::after {
+          inset: 9px;
+        }
+        .letter-masthead {
+          padding-bottom: 20px;
+        }
+        .letter-masthead .wordmark {
+          font-size: 25px;
+        }
+        .letter-masthead span:last-child {
+          font-size: 11px;
+        }
+        .letter-greeting {
+          font-size: 21px;
+          margin-top: 27px;
+        }
+        .letter-copy {
+          font-size: 17px;
+          line-height: 1.85;
+        }
+        .letter-copy blockquote {
+          font-size: 21px;
+          padding-left: 16px;
+        }
+        .letter-paper h2 {
+          font-size: 36px;
+        }
+        .reading main {
+          padding: 25px 14px 28px;
+        }
+        .reading-actions {
+          gap: 10px;
+        }
+        footer {
+          margin: 0 23px;
+          align-items: flex-start;
+          padding-top: 15px;
+          gap: 12px;
+        }
+        .demo-label {
+          font-size: 11px;
+        }
+        .demo-controls {
+          width: 100%;
+          gap: 8px;
+          justify-content: space-between;
+        }
+        .demo-controls select {
+          font-size: 16px;
+          max-width: 100%;
+        }
+        .demo-controls label {
+          font-size: 12px;
+        }
+        .shell::before {
+          width: 130vw;
+          height: 130vw;
+          left: -110%;
+          top: 20%;
+        }
+        .shell::after {
+          width: 130vw;
+          height: 130vw;
+          right: -110%;
+          top: 30%;
+        }
+      }
+      @media (max-width: 360px) {
+        main {
+          padding-left: 18px;
+          padding-right: 18px;
+        }
+        .intro h1 {
+          font-size: 35px;
+        }
+        .header-note {
+          font-size: 11px;
+        }
+        .envelope-area {
+          margin-top: 51px;
+        }
+        .recipient strong {
+          font-size: 21px;
+        }
+        .letter-paper {
+          padding: 28px 24px;
+        }
+        .letter-paper h2 {
+          font-size: 32px;
+        }
+        .demo-controls {
+          display: block;
+        }
+        .demo-controls label {
+          display: block;
+          margin-bottom: 5px;
+        }
+        .demo-controls select {
+          width: 100%;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+        .envelope {
+          transform: none;
+        }
+      }
+      /* A full-height invitation, inspired by the folded paper in the reference. */
+      :root {
+        --desk: #e4dfd0;
+        --ink: #655534;
+        --muted: #827257;
+        --paper: #fbf8ed;
+      }
+      .shell {
+        max-width: 620px;
+        margin: auto;
+        min-height: 100svh;
+        background: #f8f5e9;
+        box-shadow: 0 0 70px #3b31242b;
+      }
+      .shell::before,
+      .shell::after,
+      header,
+      .intro-copy,
+      .postmark,
+      .fold-left,
+      .fold-right,
+      .fold-bottom,
+      .hint {
+        display: none;
+      }
+      main {
+        display: block;
+        padding: 0;
+      }
+      .intro {
+        display: block;
+        max-width: none;
+      }
+      .envelope-interaction {
+        position: relative;
+        min-height: 100svh;
+        overflow: hidden;
+        background: #f4f0e2;
+      }
+      .envelope-area {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        perspective: 1500px;
+      }
+      .envelope {
+        height: 100svh;
+        min-height: 620px;
+        aspect-ratio: auto;
+        transform: none;
+        border-radius: 0;
+        box-shadow: none;
+        background: #f7f3e6;
+        overflow: hidden;
+      }
+      .envelope-back {
+        background-color: #f6f2e5;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23c9b98a' stroke-opacity='.3' stroke-width='.8'%3E%3Cpath d='M-20 150C35 125 35 75 95 42S150 8 200 10M-10 160C45 130 47 80 100 50S158 18 190 18M92 180c5-48 35-64 88-75M100 180c7-42 34-58 80-67'/%3E%3Cpath d='M43 111c-18-2-25-11-27-21 14-1 24 6 27 21zm7-10c-3-17 1-29 12-34 6 15 1 27-12 34zm72 37c-15-2-22-9-24-19 13-1 21 5 24 19zm8-8c-2-15 3-24 13-28 4 13 0 22-13 28zM139 40c-10-2-15-9-14-17 9 0 14 7 14 17z'/%3E%3Ccircle cx='72' cy='28' r='3'/%3E%3Ccircle cx='72' cy='20' r='5'/%3E%3Ccircle cx='79' cy='25' r='5'/%3E%3Ccircle cx='76' cy='33' r='5'/%3E%3Ccircle cx='68' cy='34' r='5'/%3E%3Ccircle cx='65' cy='25' r='5'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      .folds {
+        z-index: 2;
+        border-radius: 0;
+        border: 1px solid #d9cba7;
+        background:
+          linear-gradient(
+              145deg,
+              transparent 49.8%,
+              #cfc09b55 50%,
+              transparent 50.2%
+            )
+            bottom left/50% 55% no-repeat,
+          linear-gradient(
+              215deg,
+              transparent 49.8%,
+              #cfc09b55 50%,
+              transparent 50.2%
+            )
+            bottom right/50% 55% no-repeat;
+      }
+      .flap {
+        z-index: 4;
+        filter: drop-shadow(0 7px 4px #a58f5a35);
+      }
+      .flap::before,
+      .flap::after {
+        clip-path: polygon(0 0, 100% 0, 50% 57%);
+        background-color: #faf7eb;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23c9b98a' stroke-opacity='.34' stroke-width='.8'%3E%3Cpath d='M-20 150C35 125 35 75 95 42S150 8 200 10M-10 160C45 130 47 80 100 50S158 18 190 18M92 180c5-48 35-64 88-75M100 180c7-42 34-58 80-67'/%3E%3Cpath d='M43 111c-18-2-25-11-27-21 14-1 24 6 27 21zm7-10c-3-17 1-29 12-34 6 15 1 27-12 34zm72 37c-15-2-22-9-24-19 13-1 21 5 24 19zm8-8c-2-15 3-24 13-28 4 13 0 22-13 28z'/%3E%3Ccircle cx='72' cy='28' r='7'/%3E%3Ccircle cx='72' cy='28' r='13'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      .flap::after {
+        clip-path: polygon(0 0, 100% 0, 50% 56%);
+      }
+      .seal-button {
+        top: 56%;
+        width: 110px;
+        height: 110px;
+      }
+      .wax {
+        background: radial-gradient(
+          circle at 35% 25%,
+          #fff2b0,
+          #d6b661 48%,
+          #8a6d31 77%,
+          #e6cf8a 82%,
+          #8a6d31 90%
+        );
+        box-shadow:
+          0 5px 10px #4c381f77,
+          inset 0 0 0 3px #947633;
+      }
+      .wax::before {
+        inset: 11px;
+        border: 2px solid #8e702e;
+        box-shadow: 0 0 0 3px #f7e4a1;
+      }
+      .wax-letter {
+        color: #72541c;
+        text-shadow: 1px 1px #ffebb2;
+        font-size: 52px;
+      }
+      .recipient {
+        bottom: 11%;
+        left: 8%;
+        right: 8%;
+        text-align: center;
+        color: #74613d;
+      }
+      .recipient small {
+        color: #877750;
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .recipient strong {
+        color: #6f5a32;
+        font-size: clamp(23px, 5vw, 31px);
+        font-weight: 400;
+      }
+      .open-cta {
+        position: absolute;
+        z-index: 5;
+        bottom: 3%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: max-content;
+        margin: 0;
+        color: #6c5b3a;
+        font-size: 12px;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+      .open-cta svg {
+        display: none;
+      }
+      .inside-paper {
+        inset: 12% 7%;
+        opacity: 0;
+        transition:
+          transform 1s cubic-bezier(0.2, 0.7, 0.2, 1) 0.75s,
+          opacity 0.3s 0.7s;
+      }
+      .opening .inside-paper {
+        opacity: 1;
+      }
+      .opening .envelope {
+        transform: none;
+      }
+      .opening .inside-paper {
+        transform: translateY(-50%);
+      }
+      .opening .flap {
+        z-index: 0;
+      }
+      .opening .open-cta {
+        opacity: 0;
+      }
+      .reading main {
+        padding: 0;
+        background: #eee9d9;
+      }
+      .letter-view {
+        width: 100%;
+        padding: 0;
+      }
+      .letter-paper {
+        min-height: 100svh;
+        background: #fbf8ed;
+        box-shadow: none;
+        border: 0;
+        padding: 65px 12% 50px;
+      }
+      .letter-paper::after {
+        inset: 16px;
+        border-color: #dacda9;
+      }
+      .letter-masthead {
+        border-color: #ddd0b0;
+      }
+      .reading-actions {
+        padding: 0 20px 35px;
+        margin: 0;
+        background: #fbf8ed;
+      }
+      footer {
+        margin: 0;
+        padding: 15px 20px max(16px, env(safe-area-inset-bottom));
+        background: #f8f5e9;
+        border-color: #e2d9c4;
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 0;
+        }
+        .envelope-area {
+          max-width: none;
+          margin: 0;
+        }
+        .envelope {
+          aspect-ratio: auto;
+        }
+        .seal-button {
+          top: 56%;
+          width: 100px;
+          height: 100px;
+        }
+        .recipient {
+          bottom: 12%;
+          left: 8%;
+          text-align: center;
+        }
+        .recipient strong {
+          font-size: 24px;
+        }
+        .open-cta {
+          margin: 0;
+        }
+        .letter-paper {
+          padding: 55px 10% 45px;
+        }
+        .reading main {
+          padding: 0;
+        }
+        footer {
+          margin: 0;
+        }
+      }
+      /* Deep burgundy paper and a separate letter, as in the video reference. */
+      body {
+        background: #1f070a;
+      }
+      .shell {
+        background: #27080b;
+        max-width: 100%;
+        box-shadow: none;
+      }
+      .envelope-interaction {
+        background: radial-gradient(
+          ellipse at 50% 38%,
+          #611b20 0%,
+          #3a0a0e 52%,
+          #1a0508 100%
+        );
+      }
+      .envelope {
+        background: transparent;
+      }
+      .envelope-back {
+        background-color: #4c1116;
+        background-image:
+          linear-gradient(
+            125deg,
+            #15020555,
+            transparent 42%,
+            #a3534930 60%,
+            #1f030680
+          ),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='none' stroke='%23c89970' stroke-opacity='.16' stroke-width='.8'%3E%3Cpath d='M-20 150C35 125 35 75 95 42S150 8 200 10M-10 160C45 130 47 80 100 50S158 18 190 18M92 180c5-48 35-64 88-75M100 180c7-42 34-58 80-67'/%3E%3Cpath d='M43 111c-18-2-25-11-27-21 14-1 24 6 27 21zm7-10c-3-17 1-29 12-34 6 15 1 27-12 34zm72 37c-15-2-22-9-24-19 13-1 21 5 24 19zm8-8c-2-15 3-24 13-28 4 13 0 22-13 28z'/%3E%3Ccircle cx='72' cy='28' r='7'/%3E%3Ccircle cx='72' cy='28' r='13'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      .flap::before,
+      .flap::after {
+        background-color: #652429;
+        background-image:
+          linear-gradient(140deg, #a05d5440, #45101644),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='none' stroke='%23d8a98b' stroke-opacity='.18' stroke-width='.8'%3E%3Cpath d='M-20 150C35 125 35 75 95 42S150 8 200 10M-10 160C45 130 47 80 100 50S158 18 190 18M92 180c5-48 35-64 88-75'/%3E%3Cpath d='M43 111c-18-2-25-11-27-21 14-1 24 6 27 21zm7-10c-3-17 1-29 12-34 6 15 1 27-12 34zm72 37c-15-2-22-9-24-19 13-1 21 5 24 19zm8-8c-2-15 3-24 13-28 4 13 0 22-13 28z'/%3E%3Ccircle cx='72' cy='28' r='7'/%3E%3Ccircle cx='72' cy='28' r='13'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      .folds {
+        border: 0;
+        background:
+          linear-gradient(
+              145deg,
+              transparent 49.8%,
+              #be88722d 50%,
+              transparent 50.2%
+            )
+            bottom left/50% 55% no-repeat,
+          linear-gradient(
+              215deg,
+              transparent 49.8%,
+              #be88722d 50%,
+              transparent 50.2%
+            )
+            bottom right/50% 55% no-repeat;
+      }
+      .recipient {
+        color: #f0d8a7;
+        bottom: 12%;
+      }
+      .recipient strong,
+      .recipient small {
+        color: #f4dfb8;
+      }
+      .open-cta {
+        color: #f4dfb8;
+        bottom: 4%;
+      }
+      .inside-paper {
+        inset: 20% 18%;
+        background: #f3e6c9;
+        box-shadow: 0 12px 35px #16030680;
+      }
+      .reading main {
+        background: radial-gradient(ellipse at 50% 20%, #631c22, #1d0508 85%);
+        padding: 65px 20px;
+      }
+      .letter-view {
+        max-width: 520px;
+        margin: auto;
+      }
+      .letter-paper {
+        min-height: 0;
+        background: #f8efd9;
+        box-shadow: 0 24px 75px #110104aa;
+        padding: 60px 12%;
+      }
+      .reading-actions {
+        background: transparent;
+        padding-top: 24px;
+      }
+      .reading-actions .text-button {
+        color: #f4dfb8;
+        border-color: #c7a976;
+      }
+      .reading-actions .text-button:hover {
+        color: #39231c;
+      }
+      .thanks-message {
+        color: #f4dfb8;
+      }
+      footer {
+        background: #27080b;
+        color: #e8d4b0;
+        border-color: #6f3838;
+      }
+      .demo-controls select {
+        background: #f5eddc;
+      }
+      @media (max-width: 600px) {
+        .reading main {
+          padding: 35px 17px;
+        }
+        .letter-paper {
+          padding: 45px 10%;
+        }
+      }
+      /* Recreate the embossed, brick-red envelope in the supplied photograph. */
+      .shell {
+        max-width: 480px;
+        background: #260807;
+      }
+      .envelope-back {
+        background: #72291e url('./embossed-roses.png') center/cover no-repeat;
+      }
+      .flap {
+        filter: drop-shadow(0 6px 3px #260907aa);
+      }
+      .flap::before,
+      .flap::after {
+        background: #7a2e23 url('./embossed-roses.png') center top/cover
+          no-repeat;
+        clip-path: polygon(0 0, 100% 0, 50% 49%);
+      }
+      .flap::after {
+        background-image:
+          linear-gradient(120deg, #ac6a491c, #23050028),
+          url('./embossed-roses.png');
+      }
+      .folds {
+        background: none;
+      }
+      .seal-button {
+        top: 49%;
+        width: 88px;
+        height: 88px;
+      }
+      .wax {
+        background: radial-gradient(
+          circle at 36% 25%,
+          #fff6d0 0,
+          #ffe9a0 18%,
+          #ddae4b 48%,
+          #9e701f 57%,
+          #fff1be 63%,
+          #b3842c 68%,
+          #fce5a5 73%,
+          #856016 80%,
+          #f7e7ba 87%,
+          #6c3e0e 93%
+        );
+        box-shadow:
+          0 6px 8px #1c0606a8,
+          inset 1px 1px 3px #fffbdc;
+        border-radius: 50%;
+      }
+      .wax::before {
+        inset: 13px;
+        border: 2px solid #fff2c0;
+        box-shadow:
+          0 0 0 2px #a77a2b,
+          inset 0 0 5px #9a6516;
+      }
+      .wax-letter {
+        font-size: 0;
+        width: 39px;
+        height: 39px;
+        background: center/contain no-repeat
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23fff1bb' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 37h28M12 34h24v-6H12zm3-6v-7h18v7m-15-7v-5h12v5m-9-5v-5h6v5M24 11V7m0 0c-3-2-2-5 0-6 2 2 2 4 0 6zM14 25q2 3 4 0t4 0 4 0 4 0 4 0M14 32q2 3 4 0t4 0 4 0 4 0 4 0'/%3E%3C/svg%3E");
+        filter: drop-shadow(0 1px 1px #9a6516);
+      }
+      .recipient {
+        bottom: 12%;
+      }
+      .recipient small,
+      .recipient strong {
+        color: #fae4c5;
+        text-shadow: 0 1px 4px #341008;
+      }
+      .open-cta {
+        bottom: 3%;
+        color: #f9e4c2;
+      }
+      .opening .inside-paper {
+        transform: translateY(-48%);
+      }
+      @media (max-width: 600px) {
+        .seal-button {
+          top: 49%;
+          width: 86px;
+          height: 86px;
+        }
+      }
+      .recipient,
+      .open-cta {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      /* The reference flap begins at the side edges, around one-third down. */
+      .flap::before,
+      .flap::after {
+        clip-path: polygon(0 0, 100% 0, 100% 30%, 50% 49%, 0 30%);
+      }
+      .flap {
+        filter: drop-shadow(0 5px 3px #1b0504b8);
+      }
+      .flap::before {
+        background-position: center top;
+      }
+      .flap::after {
+        background-position: center top;
+      }
+      .seal-button {
+        width: 88px;
+        height: 88px;
+      }
+      .wax {
+        border-radius: 48% 52% 49% 51% / 52% 48% 52% 48%;
+        transform: rotate(-8deg);
+        box-shadow:
+          0 4px 3px #140303cc,
+          0 8px 9px #1a050592,
+          inset 1px 2px 3px #fffbdc;
+      }
+      .wax::before {
+        border-radius: 50%;
+      }
+      @media (max-width: 600px) {
+        .seal-button {
+          width: 86px;
+          height: 86px;
+        }
+      }
+      .cinematic-stage {
+        position: relative;
+        height: 100svh;
+        min-height: 400px;
+        background: #290a06;
+        overflow: hidden;
+      }
+      .cinematic-stage video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        pointer-events: none;
+      }
+      .cinematic-stage button {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        background: transparent;
+        z-index: 2;
+      }
+      .cinematic-stage button:focus-visible {
+        outline: 3px solid #f5dfa8;
+        outline-offset: -7px;
+      }
+      .envelope-interaction {
+        display: none;
+      }
+      .shell {
+        max-width: 480px;
+      }
+      .reading main {
+        padding: 24px 14px;
+      }
+      .letter-paper {
+        background: #eadcc1;
+        padding: 38px 10%;
+        color: #493b30;
+      }
+      .letter-masthead {
+        display: none;
+      }
+      .letter-greeting {
+        margin-top: 0;
+      }
+      .letter-paper h2 {
+        font-size: clamp(28px, 6vw, 37px);
+        line-height: 1.35;
+      }
+      .letter-paper::after {
+        inset: 10px;
+        border-color: #b4a381;
+      }
+
+      /* The Maison-inspired banquet interior. Event copy is intentionally provisional. */
+      .reading main {
+        padding: 0;
+        background: #f6f2e9;
+      }
+      .reading .letter-view {
+        width: 100%;
+        max-width: none;
+        padding: 0;
+      }
+      .gala-invitation {
+        background: #f6f2e9;
+        color: #645b4b;
+        font-family: var(--serif);
+        text-align: center;
+        overflow: hidden;
+        animation: paper-arrive 0.8s ease both;
+      }
+      .gala-cover {
+        position: relative;
+        aspect-ratio: 1072/1928;
+        background: #e5dfd0 url('./reference/maison-hall.jpg') center/100% 100%
+          no-repeat;
+      }
+      .gala-cover-copy {
+        position: absolute;
+        top: 40%;
+        left: 23%;
+        width: 54%;
+      }
+      .gala-invite-line {
+        font-size: clamp(11px, 2.8vw, 14px);
+        margin: 0 0 17px;
+        line-height: 1.6;
+      }
+      #letter-title {
+        font-family: var(--serif);
+        font-weight: 400;
+        margin: 0;
+        line-height: 1.35;
+        color: #5a5144;
+        letter-spacing: 0;
+      }
+      #letter-title:focus {
+        outline: none;
+      }
+      #letter-title span {
+        display: block;
+        font-size: clamp(29px, 7vw, 38px);
+        font-style: italic;
+        white-space: nowrap;
+      }
+      #letter-title strong {
+        display: block;
+        font-size: clamp(42px, 12vw, 65px);
+        font-weight: 400;
+        letter-spacing: 0.06em;
+        margin: 5px 0;
+      }
+      .gala-rule {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+        font-size: 13px;
+        color: #998970;
+        margin: 24px auto;
+        max-width: 160px;
+      }
+      .gala-rule:before,
+      .gala-rule:after {
+        content: '';
+        height: 1px;
+        width: 44px;
+        background: #b7ac95;
+      }
+      .gala-cover-tagline {
+        font-size: clamp(13px, 3.1vw, 17px);
+        line-height: 1.9;
+        margin: 0;
+      }
+      .gala-scroll {
+        position: absolute;
+        bottom: 16%;
+        left: 25%;
+        width: 50%;
+        font-family: var(--sans);
+        font-size: 10px;
+        color: #665d4e;
+        text-decoration: none;
+        line-height: 1.6;
+      }
+      .gala-scroll span {
+        display: block;
+        font-size: 24px;
+      }
+      .gala-note,
+      .gala-program,
+      .gala-dress,
+      .gala-closing {
+        padding: 64px 11%;
+      }
+      .gala-small {
+        font-family: var(--sans);
+        font-size: 11px;
+        line-height: 1.8;
+        letter-spacing: 0.07em;
+        margin: 0 0 20px;
+        color: #7c715f;
+      }
+      .gala-invitation h2 {
+        font-family: var(--serif);
+        font-size: 34px;
+        font-weight: 400;
+        line-height: 1.45;
+        margin: 0 0 25px;
+        letter-spacing: -0.025em;
+      }
+      .gala-invitation .gala-guest {
+        font-size: 27px;
+        overflow-wrap: anywhere;
+        line-height: 1.6;
+        margin-bottom: 0;
+      }
+      .gala-note h3 {
+        font-size: 29px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 1.55;
+        margin: 28px 0;
+      }
+      .gala-note p:not(.gala-small) {
+        font-size: 16px;
+        line-height: 2;
+      }
+      .gala-signature {
+        margin-top: 32px;
+      }
+      .gala-signature em {
+        font-size: 26px;
+        line-height: 2.2;
+      }
+      .gala-details {
+        padding: 28px;
+        background: #eee6d7;
+      }
+      .gala-detail-frame {
+        border: 1px solid #bfb29a;
+        outline: 1px solid #bfb29a;
+        outline-offset: 7px;
+        padding: 37px 17px;
+      }
+      .gala-event-info {
+        margin: 30px 0;
+      }
+      .gala-event-info > div + div {
+        margin-top: 28px;
+      }
+      .gala-event-info dt {
+        font-family: var(--sans);
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        margin-bottom: 8px;
+      }
+      .gala-event-info dd {
+        margin: 0;
+        font-size: 22px;
+        font-style: italic;
+        line-height: 1.6;
+      }
+      .gala-detail-note {
+        font-size: 13px;
+        line-height: 1.9;
+        margin: 0;
+      }
+      .gala-timeline {
+        list-style: none;
+        padding: 0;
+        margin: 42px 0 0;
+        text-align: left;
+      }
+      .gala-timeline li {
+        position: relative;
+        padding: 0 0 30px 28px;
+        border-left: 1px solid #c9bda8;
+      }
+      .gala-timeline li:last-child {
+        padding-bottom: 0;
+      }
+      .gala-timeline li:before {
+        content: '✦';
+        position: absolute;
+        left: -6px;
+        top: 3px;
+        background: #f6f2e9;
+        font-size: 12px;
+        color: #9f8b6a;
+      }
+      .gala-timeline h3 {
+        margin: 0 0 10px;
+        font-size: 23px;
+        font-weight: 400;
+        line-height: 1.5;
+      }
+      .gala-timeline p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.9;
+      }
+      .gala-dress {
+        background: #eae4d7;
+      }
+      .gala-dress p:last-child,
+      .gala-closing p {
+        font-size: 15px;
+        line-height: 2;
+      }
+      .gala-swatches {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin: 28px 0;
+      }
+      .gala-swatches i {
+        width: 27px;
+        height: 27px;
+        border-radius: 50%;
+        background: #292624;
+        border: 1px solid #ac9e87;
+      }
+      .gala-swatches i:nth-child(2) {
+        background: #f5eee2;
+      }
+      .gala-swatches i:nth-child(3) {
+        background: #631e2a;
+      }
+      .gala-closing {
+        padding-bottom: 35px;
+      }
+      .gala-closing-brand {
+        display: block;
+        font-size: 33px;
+        letter-spacing: 0.2em;
+        margin: 30px 0 0;
+      }
+      .reading-actions {
+        background: #f6f2e9;
+        padding: 0 20px 45px;
+        margin: 0;
+        gap: 12px;
+      }
+      .reading-actions .text-button {
+        color: #645b4b;
+        border-color: #b8aa91;
+        font-size: 12px;
+      }
+      .reading-actions .text-button:hover {
+        background: #e7ddcc;
+      }
+      .thanks-message {
+        color: #645b4b;
+        font-size: 16px;
+      }
+      @media (max-width: 360px) {
+        .gala-cover-copy {
+          top: 39%;
+        }
+        .gala-invite-line {
+          margin-bottom: 10px;
+        }
+        .gala-rule {
+          margin: 17px auto;
+        }
+        .gala-note,
+        .gala-program,
+        .gala-dress,
+        .gala-closing {
+          padding: 48px 9%;
+        }
+        .gala-invitation h2 {
+          font-size: 30px;
+        }
+      }
+      #maison-frame {
+        display: block;
+        width: 100%;
+        height: 100svh;
+        height: 100dvh;
+        border: 0;
+        background: #340912;
+      }
+      .reading .reading-actions {
+        display: none;
+      }
+      .opening .cinematic-stage {
+        animation: red-open-out 0.45s ease 0.75s both;
+      }
+      @keyframes red-open-out {
+        to {
+          opacity: 0;
+          transform: scale(1.04);
+        }
+      }
+      /* Paint to the screen edges; browser chrome uses the same burgundy. */
+      html,
+      body,
+      .reading main {
+        background: #340912;
+      }
+      @media (max-width: 600px) {
+        .shell {
+          width: 100%;
+          max-width: none;
+          min-height: 100dvh;
+          box-shadow: none;
+        }
+        .cinematic-stage {
+          height: 100dvh;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="texture" aria-hidden="true"></div>
+    <div class="shell" id="letter-app">
+      <header>
+        <div class="wordmark" aria-label="Acta">acta.</div>
+        <div class="header-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="1.5" />
+            <path d="m3 6 9 7 9-7" /></svg
+          ><span>Một lá thư, dành riêng cho bạn</span>
+        </div>
+      </header>
+      <main id="main">
+        <section class="intro" id="intro" aria-labelledby="intro-title">
+          <div class="cinematic-stage">
+            <video
+              id="motion-intro"
+              poster="./motion/acta-opening-curtain-v2-poster.jpg"
+              preload="auto"
+              muted
+              playsinline
+              aria-hidden="true"
+            ></video>
+            <button
+              id="motion-open"
+              type="button"
+              aria-label="Mở lá thư dành cho Nguyễn Phương Duy"
+              aria-controls="letter-view"
+              aria-expanded="false"
+            ></button>
+          </div>
+          <div class="intro-copy">
+            <p class="from">Từ đội ngũ Acta, với sự trân trọng</p>
+            <h1 id="intro-title">
+              Có một điều,<span>Acta muốn gửi bạn.</span>
+            </h1>
+            <p class="intro-sub">
+              Giữa những ngày bận rộn,<br />mong bạn dành một chút thời gian cho
+              lá thư này.
+            </p>
+          </div>
+          <div class="envelope-interaction">
+            <div class="envelope-area">
+              <div
+                class="envelope"
+                aria-label="Phong thư giấy hoa văn có dấu sáp vàng"
+              >
+                <div class="envelope-back" aria-hidden="true"></div>
+                <div class="inside-paper" aria-hidden="true">
+                  <strong>Một lời cảm ơn.</strong
+                  ><span>Từ trái tim của Acta</span>
+                </div>
+                <div class="folds" aria-hidden="true">
+                  <div class="fold-left"></div>
+                  <div class="fold-right"></div>
+                  <div class="fold-bottom"></div>
+                </div>
+                <div class="flap" aria-hidden="true"></div>
+                <div class="postmark" aria-hidden="true">
+                  <svg viewBox="0 0 32 32">
+                    <path
+                      d="M16 27V10m0 7c-9 0-11-7-11-7s10-1 11 7Zm0 4c10 0 11-9 11-9s-10 1-11 9Zm0-8c-6-5 0-11 0-11s6 6 0 11Z"
+                    />
+                  </svg>
+                </div>
+                <div class="recipient">
+                  <small>Thân gửi</small
+                  ><strong data-recipient>Nguyễn Phương Duy</strong>
+                </div>
+                <button
+                  class="seal-button"
+                  id="seal"
+                  type="button"
+                  aria-label="Mở lá thư dành cho Nguyễn Phương Duy"
+                  aria-controls="letter-view"
+                  aria-expanded="false"
+                >
+                  <span class="wax" aria-hidden="true"
+                    ><span class="wax-letter">a</span></span
+                  >
+                </button>
+              </div>
+            </div>
+            <button
+              class="open-cta"
+              id="open-letter"
+              type="button"
+              aria-controls="letter-view"
+              aria-expanded="false"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M8 12V5a2 2 0 0 1 4 0v6-2a2 2 0 0 1 4 0v3-1a2 2 0 0 1 4 0v4c0 4-2 6-6 6h-1c-2 0-3-1-4-2l-5-6a2 2 0 0 1 3-2l3 3"
+                /></svg
+              ><span>Chạm để mở thư</span>
+            </button>
+            <p class="hint">Hoặc chạm vào dấu sáp trên phong bì</p>
+          </div>
+        </section>
+        <section
+          class="letter-view"
+          id="letter-view"
+          aria-label="Thư mời đại tiệc 7 năm"
+          hidden
+        >
+          <iframe
+            id="maison-frame"
+            title="Thư mời đại tiệc 7 năm"
+            src="./maison/shareholder.html"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads"
+            loading="eager"
+          ></iframe>
+          <div class="reading-actions">
+            <button class="text-button" id="replay" type="button">
+              Gấp thư, mở lại</button
+            ><button class="text-button" id="acknowledge" type="button">
+              Đã nhận thư mời
+            </button>
+            <p class="thanks-message" id="thanks" hidden>
+              Acta rất mong được đón tiếp bạn.
+            </p>
+          </div>
+        </section>
+        <p class="sr-only" id="status" role="status" aria-live="polite"></p>
+      </main>
+    </div>
+    <noscript
+      ><p>
+        Bản mẫu cần JavaScript để mở thư. Vui lòng bật JavaScript trong trình
+        duyệt.
+      </p></noscript
+    >
+    <script>
+      (() => {
+        'use strict';
+        // Demo fixtures only. Production must resolve a recipient from a verified
+        // server token; never trust a display name or userId from URL parameters.
+        const recipientName = 'Nguyễn Phương Duy';
+        const app = document.getElementById('letter-app');
+        const intro = document.getElementById('intro');
+        const letter = document.getElementById('letter-view');
+        const seal = document.getElementById('seal');
+        const openButton = document.getElementById('open-letter');
+        const replayButton = document.getElementById('replay');
+        const acknowledge = document.getElementById('acknowledge');
+        const thanks = document.getElementById('thanks');
+        const status = document.getElementById('status');
+        const motionIntro = document.getElementById('motion-intro');
+        const motionOpen = document.getElementById('motion-open');
+        const reducedMotion = window.matchMedia(
+          '(prefers-reduced-motion: reduce)',
+        );
+        let phase = 'sealed';
+        let timer = null;
+        let interiorReady = false;
+        let videoFinished = false;
+        let curtainTimer = null;
+        const maisonFrame = document.getElementById('maison-frame');
+        const motionVariant = window.matchMedia('(max-aspect-ratio: 1/2)')
+          .matches
+          ? 'acta-opening-curtain-tall-v2'
+          : 'acta-opening-curtain-v2';
+        motionIntro.poster = './motion/' + motionVariant + '-poster.jpg';
+        motionIntro.src = './motion/' + motionVariant + '.mp4?v=2';
+        const sendToInterior = (type) =>
+          maisonFrame.contentWindow?.postMessage(
+            { type },
+            window.location.origin,
+          );
+        maisonFrame.addEventListener('load', () => {
+          sendToInterior('acta:prepare');
+          if (phase === 'reading') sendToInterior('acta:opening-complete');
+        });
+        window.addEventListener('message', (event) => {
+          if (
+            event.origin !== window.location.origin ||
+            event.source !== maisonFrame.contentWindow
+          )
+            return;
+          if (event.data?.type === 'acta:curtain-complete') {
+            finishCurtain();
+            return;
+          }
+          if (event.data?.type !== 'acta:interior-ready') return;
+          interiorReady = true;
+          if (phase === 'reading') sendToInterior('acta:opening-complete');
+          if (videoFinished && phase === 'opening') reveal();
+        });
+
+        function reset({ focus = false } = {}) {
+          window.clearTimeout(timer);
+          window.clearTimeout(curtainTimer);
+          curtainTimer = null;
+          timer = null;
+          phase = 'sealed';
+          videoFinished = false;
+          motionIntro.pause();
+          motionIntro.currentTime = 0;
+          motionIntro.hidden = false;
+          motionOpen.disabled = false;
+          motionOpen.setAttribute('aria-expanded', 'false');
+          app.classList.remove(
+            'opening',
+            'reading',
+            'extracting',
+            'curtain-revealing',
+          );
+          sendToInterior('acta:reset');
+          intro.hidden = false;
+          letter.hidden = true;
+          seal.disabled = false;
+          openButton.disabled = false;
+          seal.setAttribute('aria-expanded', 'false');
+          openButton.setAttribute('aria-expanded', 'false');
+          acknowledge.hidden = false;
+          thanks.hidden = true;
+          openButton.querySelector('span').textContent = 'Chạm để mở thư';
+          if (focus) {
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            motionOpen.focus({ preventScroll: true });
+          }
+        }
+
+        function finishCurtain() {
+          if (!app.classList.contains('curtain-revealing')) return;
+          window.clearTimeout(curtainTimer);
+          curtainTimer = null;
+          app.classList.remove('curtain-revealing');
+          sendToInterior('acta:finish-curtain');
+          status.textContent =
+            'Lá thư dành cho ' + recipientName + ' đã được mở.';
+          maisonFrame.focus({ preventScroll: true });
+        }
+
+        function reveal() {
+          if (phase !== 'opening') return;
+          window.clearTimeout(timer);
+          motionIntro.pause();
+          phase = 'reading';
+          intro.hidden = true;
+          letter.hidden = false;
+          app.classList.remove('opening', 'extracting');
+          app.classList.add('reading');
+          if (!reducedMotion.matches) {
+            app.classList.add('curtain-revealing');
+            curtainTimer = window.setTimeout(finishCurtain, 2100);
+          }
+          sendToInterior('acta:opening-complete');
+          motionOpen.setAttribute('aria-expanded', 'true');
+          seal.setAttribute('aria-expanded', 'true');
+          openButton.setAttribute('aria-expanded', 'true');
+          status.textContent = reducedMotion.matches
+            ? 'Lá thư dành cho ' + recipientName + ' đã được mở.'
+            : 'Đang vén rèm, mở lời mời dành cho ' + recipientName + '.';
+          window.scrollTo({ top: 0, behavior: 'instant' });
+          if (reducedMotion.matches) maisonFrame.focus({ preventScroll: true });
+        }
+
+        function finishOpening() {
+          if (phase !== 'opening' || videoFinished) return;
+          videoFinished = true;
+          window.clearTimeout(timer);
+          motionIntro.pause();
+          if (interiorReady || reducedMotion.matches) {
+            reveal();
+            return;
+          }
+          // The movie ends on CLOSED velvet. Continue those same panels in the
+          // DOM only after the interior is ready, so the cover is revealed once.
+          sendToInterior('acta:prepare');
+          timer = window.setTimeout(reveal, 1500);
+        }
+
+        function open() {
+          if (phase !== 'sealed') return;
+          phase = 'opening';
+          motionOpen.disabled = true;
+          seal.disabled = true;
+          openButton.disabled = true;
+          openButton.querySelector('span').textContent = 'Đang mở thư…';
+          status.textContent = 'Đang mở lá thư của bạn.';
+          app.classList.add('opening');
+          if (reducedMotion.matches) reveal();
+          else {
+            // Finish on media completion, rather than guessing the animation length.
+            timer = window.setTimeout(finishOpening, 6000);
+            motionIntro.play().catch(finishOpening);
+          }
+        }
+
+        motionIntro.addEventListener('loadedmetadata', () => {
+          if (phase === 'sealed') motionIntro.currentTime = 0;
+        });
+        motionIntro.addEventListener('ended', finishOpening);
+        motionIntro.addEventListener('error', () => {
+          if (phase === 'opening') finishOpening();
+        });
+        motionOpen.addEventListener('click', open);
+
+        seal.addEventListener('click', open);
+        openButton.addEventListener('click', open);
+        replayButton.addEventListener('click', () => {
+          reset({ focus: true });
+          status.textContent = 'Đã gấp thư. Bạn có thể mở lại.';
+        });
+        acknowledge.addEventListener('click', () => {
+          acknowledge.hidden = true;
+          thanks.hidden = false;
+          status.textContent = thanks.textContent;
+          replayButton.focus({ preventScroll: true });
+        });
+        reducedMotion.addEventListener('change', (event) => {
+          if (event.matches && phase === 'opening') {
+            window.clearTimeout(timer);
+            reveal();
+          }
+          if (event.matches && phase === 'reading') finishCurtain();
+        });
+      })();
+    </script>
+  </body>
+</html>

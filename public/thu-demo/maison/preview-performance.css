@@ -1,0 +1,20 @@
+/* Keep entry reveals, but stop decorative loops while the reader scrolls. */
+.sticker-float {
+  animation: none !important;
+}
+/* Match the bridge card width while preserving normal touch/wheel scrolling. */
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

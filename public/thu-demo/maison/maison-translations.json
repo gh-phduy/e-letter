@@ -1,0 +1,928 @@
+{
+  "en": {
+    "hero": {
+      "tapToOpen": "Tap to open",
+      "gettingMarried": "We're Getting Married",
+      "date": "12 June 2027",
+      "confirmAttendance": "You are invited to our wedding",
+      "scrollDown": "SCROLL DOWN",
+      "names": "Valentina  &  Mateo"
+    },
+    "countdown": {
+      "title": "Counting the Days",
+      "subtitle": "\n",
+      "days": "days",
+      "hours": "hours",
+      "minutes": "minutes",
+      "seconds": "seconds"
+    },
+    "invitation": {
+      "subtitle": "You Are Invited",
+      "title": "Together with our beloved families\nwe joyfully invite you\nto share in our wedding day"
+    },
+    "ourStory": {
+      "journey": "",
+      "title": "Our Story",
+      "events": [
+        {
+          "year": "2019",
+          "title": "The Meeting",
+          "text": "A white-washed courtyard in Ronda, a spilled glass of wine, and a conversation that lasted until the jasmine closed for the night."
+        },
+        {
+          "year": "2022",
+          "title": "The Adventure",
+          "text": "Slow mornings, long drives through olive groves, and a small apartment full of flowers we never remembered to water."
+        },
+        {
+          "year": "2024",
+          "title": "The Question",
+          "text": "On the old bridge at sunrise, with the valley still asleep, one question — and the easiest yes ever given."
+        },
+        {
+          "year": "2027",
+          "title": "The Wedding",
+          "text": "And now, surrounded by everyone we love, we begin the chapter we have been writing all along."
+        }
+      ]
+    },
+    "ourJourney": {
+      "title": "Our Journey",
+      "subtitle": "A love story in a few short chapters",
+      "events": [
+        {
+          "year": "2019",
+          "title": "The Meeting",
+          "text": "A white-washed courtyard in Ronda, a spilled glass of wine, and a conversation that lasted until the jasmine closed for the night."
+        },
+        {
+          "year": "2022",
+          "title": "The Adventure",
+          "text": "Slow mornings, long drives through olive groves, and a small apartment full of flowers we never remembered to water."
+        },
+        {
+          "year": "2024",
+          "title": "The Question",
+          "text": "On the old bridge at sunrise, with the valley still asleep, one question — and the easiest yes ever given."
+        },
+        {
+          "year": "2027",
+          "title": "The Wedding",
+          "text": "And now, surrounded by everyone we love, we begin the chapter we have been writing all along."
+        }
+      ]
+    },
+    "dayProgram": {
+      "label": "The Timeline",
+      "title": "Our Wedding Day",
+      "subtitle": "Saturday, 12 June 2027 · Ronda, Málaga",
+      "events": [
+        {
+          "time": "15:30",
+          "title": "Arrival",
+          "description": "Welcome drinks in the church gardens"
+        },
+        {
+          "time": "16:00",
+          "title": "Ceremony",
+          "description": "Iglesia de Santa María la Blanca"
+        },
+        {
+          "time": "17:30",
+          "title": "Cocktail Hour",
+          "description": "Canapés & cava on the terrace"
+        },
+        {
+          "time": "19:30",
+          "title": "Dinner",
+          "description": "Under the olive trees at La Rosaleda"
+        },
+        {
+          "time": "22:00",
+          "title": "First Dance",
+          "description": "Followed by the cutting of the cake"
+        },
+        {
+          "time": "22:30",
+          "title": "The Party",
+          "description": "Dancing beneath the lanterns"
+        },
+        {
+          "time": "02:00",
+          "title": "Farewell",
+          "description": "Late-night bites and goodbyes"
+        }
+      ]
+    },
+    "gifts": {
+      "title": "Day Programme",
+      "description": " ",
+      "description2": "For those who wish to honour us with a gift, we have lovingly prepared a list that will help us begin this new chapter together.",
+      "viewGiftList": "View Gift List",
+      "downloadHere": "See the list here ↗",
+      "sectionTitle": "Order of Events",
+      "sectionSubtitle": "How our special day will unfold",
+      "event1Title": "The Ceremony",
+      "event1Desc": "A very special moment in the church, surrounded by family and friends.",
+      "event1Location": "📍 Iglesia de Santa María la Blanca",
+      "event2Title": "The Reception",
+      "event2Desc": "A celebration of love, good food, music and dancing at the hacienda.",
+      "event2Location": "📍 Hacienda La Rosaleda",
+      "event3Title": "The Party",
+      "event3Desc": "A night of dancing and joy under the Andalusian sky.",
+      "event3Location": "📍 Hacienda La Rosaleda"
+    },
+    "registry": {
+      "label": "With Gratitude",
+      "title": "Gift List",
+      "intro": "Your presence at our wedding is the greatest gift of all.",
+      "intro2": "However, if you would like to honour us with a gift, a contribution towards our new journey together would be deeply appreciated.",
+      "showDetails": "Show Details",
+      "hideDetails": "Hide Details",
+      "bankTitle": "Bank Details",
+      "bankNote": "If you prefer, you can send your gift directly.",
+      "bankFields": [
+        {
+          "label": "Account Name",
+          "value": "Valentina & Mateo Ruiz"
+        },
+        {
+          "label": "Bank",
+          "value": "Banco Santander"
+        },
+        {
+          "label": "IBAN",
+          "value": "ES12 3456 7890 1234 5678 9012"
+        },
+        {
+          "label": "Reference",
+          "value": "Wedding Gift"
+        }
+      ],
+      "copied": "Copied",
+      "copy": "Copy"
+    },
+    "accommodation": {
+      "label": "Where to Stay",
+      "title": "Accommodation",
+      "intro": "Ronda is best enjoyed slowly. We have gathered a few favourite places to rest, all a short drive from the hacienda.",
+      "hotels": [
+        {
+          "name": "Parador de Ronda",
+          "tier": "Cliffside Classic",
+          "distance": "9 min from the church",
+          "description": "Perched above the gorge, with white terraces and the best sunset in town.",
+          "price": "from 180 EUR / night",
+          "code": "VALMAT27",
+          "url": "https://www.google.com/maps/search/Parador+de+Ronda"
+        },
+        {
+          "name": "Hotel Catalonia Ronda",
+          "tier": "Quiet & Central",
+          "distance": "12 min from the church",
+          "description": "A calm rooftop pool and old-town streets right outside the door.",
+          "price": "from 140 EUR / night",
+          "url": "https://www.google.com/maps/search/Hotel+Catalonia+Ronda"
+        },
+        {
+          "name": "Cortijo La Rosaleda",
+          "tier": "At the Venue",
+          "distance": "On site",
+          "description": "A handful of whitewashed rooms among the olive trees, for those who stay late.",
+          "price": "from 210 EUR / night",
+          "url": "https://www.google.com/maps/search/Ronda+Malaga"
+        }
+      ],
+      "codeLabel": "Booking code",
+      "bookLabel": "View & Book",
+      "copied": "Code copied",
+      "note": "Rooms are held under our names until 1 April 2027."
+    },
+    "details": {
+      "subtitle": "Where to Join Us",
+      "title": "Event Details",
+      "description": "We can't wait to celebrate this special day with you. Here is everything you need to know.",
+      "ceremony": "Ceremony",
+      "ceremonyDesc": "Join us as we say our vows, surrounded by the people we love.",
+      "openMaps": "Open in Maps",
+      "addCalendar": "Add to Calendar",
+      "dressCode": "Dress Code",
+      "breakfastLabel": "Welcome Reception",
+      "breakfastDesc": "Refreshments will be served on arrival",
+      "arrivalTitle": "Arrival & Parking",
+      "parkingInfo": "Parking is available at",
+      "parkingStreet": "Hacienda La Rosaleda",
+      "parkingExtra": ", with plenty of space for all our guests.",
+      "importantNote": "Important Note",
+      "parkingRestriction": "Please follow the signage on arrival and use the designated parking areas.",
+      "carpoolNote": "We encourage you to share a car whenever possible.",
+      "ceremonyLabel": "Ceremony",
+      "ceremonyVenueName": "Iglesia de Santa María la Blanca",
+      "ceremonyAddress": "Calle de las Azucenas 12, 29400 Ronda, Málaga, Spain",
+      "receptionLabel": "Reception",
+      "receptionVenueName": "Hacienda La Rosaleda",
+      "receptionAddress": "Carretera de los Olivos km 4, 29400 Ronda, Málaga, Spain"
+    },
+    "menu": {
+      "label": "At The Table",
+      "title": "The Menu",
+      "intro": "A long Andalusian dinner under the olive trees, served slowly and with love.",
+      "courses": [
+        {
+          "course": "To Begin",
+          "name": "Aperitivo in the Garden",
+          "description": "Iberian ham, marinated olives, almond gazpacho and a glass of cava."
+        },
+        {
+          "course": "Main",
+          "name": "Slow-Roasted Lamb",
+          "description": "With rosemary potatoes and glazed spring vegetables."
+        },
+        {
+          "course": "Sweet",
+          "name": "Wedding Cake & Petits Fours",
+          "description": "Vanilla and elderflower cake, served with coffee and sweet wine."
+        }
+      ],
+      "note": "Vegetarian, vegan and allergy-friendly menus are available — simply let us know in your RSVP."
+    },
+    "thingsToDo": {
+      "label": "While You Are Here",
+      "title": "Things To Do",
+      "intro": "A few of our favourite places in Ronda, should you stay a little longer.",
+      "places": [
+        {
+          "tag": "Landmark",
+          "name": "Puente Nuevo",
+          "description": "The famous bridge over El Tajo gorge — best at golden hour.",
+          "distance": "5 min from the old town"
+        },
+        {
+          "tag": "Wine",
+          "name": "Bodegas Descalzos Viejos",
+          "description": "A tasting among the vines with views over the valley.",
+          "distance": "10 min by car"
+        },
+        {
+          "tag": "Escape",
+          "name": "Setenil de las Bodegas",
+          "description": "White houses tucked beneath the rock — perfect for a slow lunch.",
+          "distance": "20 min by car"
+        }
+      ]
+    },
+    "transport": {
+      "title": "Getting There",
+      "subtitle": "Transport & Arrivals",
+      "cards": [
+        {
+          "title": "Shuttle Bus",
+          "when": "12 JUNE",
+          "detail": "From Ronda Town Square",
+          "note": "Coaches depart at 15:00 and return from Hacienda La Rosaleda at 01:00."
+        },
+        {
+          "title": "Parking & Taxis",
+          "when": "ALL DAY",
+          "detail": "Free On-Site Parking",
+          "note": "Taxis are limited in Ronda — we recommend booking your return in advance."
+        }
+      ]
+    },
+    "dressCode": {
+      "subtitle": "A few gentle notes",
+      "men": "Men",
+      "menCode": "Formal",
+      "menDesc": "Formal",
+      "women": "Women",
+      "womenCode": "Formal",
+      "womenDesc": "Formal",
+      "note": "",
+      "title": "Dress Code",
+      "dressCodeLabel": "Formal",
+      "description": "Such a special occasion deserves your most elegant look. White dresses and navy suits are kindly reserved for the bride and groom."
+    },
+    "rsvp": {
+      "subtitle": "Be Our Guest",
+      "title": "RSVP",
+      "confirmAttendance": "Confirm Your Attendance",
+      "deadline": "Please reply before 1 May 2027. ",
+      "thankYouTitle": "Thank you for confirming",
+      "thankYouDesc1": "We are so happy to know you will be with us on this very special day.",
+      "thankYouDesc2": "Thank you for being part of our story.",
+      "thankYouVenue": "See you on 12 June.",
+      "thankYouSignature": "Valentina & Mateo",
+      "addCalendar": "Add to calendar",
+      "cantAttendNote": "If for any reason you cannot join us, we would be grateful to know in advance. You can reach us on WhatsApp.",
+      "declineTitle": "We will miss you",
+      "declineDesc1": "Thank you for letting us know you can't be with us.",
+      "declineDesc2": "You will be in our thoughts, and we hope to see you very soon.",
+      "submitAnother": "Send Another Response",
+      "fullName": "Full Name *",
+      "fullNamePlaceholder": "Your full name",
+      "email": "Email *",
+      "emailPlaceholder": "you@email.com",
+      "attending": "Will you be joining us? *",
+      "accept": "Yes, I'll be there",
+      "decline": "Sadly, no",
+      "guests": "Number of Guests",
+      "guest": "Guest",
+      "guestsLabel": "Guests",
+      "dietary": {
+        "title": "Allergies & dietary requirements",
+        "description": "It is very important for us to know about any dietary restrictions. Please tick all that apply:",
+        "glutenFree": "Gluten free / Coeliac",
+        "lactoseFree": "Lactose free",
+        "vegetarian": "Vegetarian",
+        "vegan": "Vegan",
+        "nutAllergy": "Nut allergy",
+        "fruitAllergy": "Fruit allergy",
+        "otherLabel": "Other allergies or restrictions:",
+        "otherPlaceholder": "For example: specific allergies, intolerances..."
+      },
+      "message": "Message for the Couple",
+      "messagePlaceholder": "Share your best wishes...",
+      "sending": "Sending...",
+      "send": "Send Confirmation",
+      "mealLabel": "Menu Choice *",
+      "mealPlaceholder": "Select your menu",
+      "mealMeat": "Meat",
+      "mealFish": "Fish",
+      "mealVegan": "Vegan",
+      "mealVegetarian": "Vegetarian",
+      "mealGluten": "Gluten free",
+      "mealAllergies": "Allergies",
+      "allergiesLabel": "Allergies / Restrictions",
+      "allergiesPlaceholder": "Tell us about any allergies or restrictions...",
+      "companionsTitle": "Companions",
+      "companionsDescription": "Due to limited capacity, each booking includes up to two people, with special consideration for close family.",
+      "addAdult": "Add adult",
+      "addChild": "Add child",
+      "adultsCount": "Adults",
+      "childrenCount": "Children",
+      "adultLabel": "Adult",
+      "childLabel": "Child",
+      "companionNamePlaceholder": "Full name",
+      "companionAllergiesPlaceholder": "Allergies / restrictions (optional)",
+      "validationPrimaryMeal": "Please select your menu",
+      "validationCompanion": "Each companion needs a name and a menu"
+    },
+    "travel": {
+      "subtitle": "Plan Your Visit",
+      "title": "Travel & Stay",
+      "description": "We want your visit to be as easy as possible. Here are a few recommendations.",
+      "whereToStay": "Where to Stay",
+      "gettingThere": "Getting There",
+      "byAir": "By Air",
+      "byAirDesc": "Málaga Airport (AGP) is the closest gateway, around 1h40 by car from Ronda. We recommend booking flights early.",
+      "byCar": "By Car",
+      "byCarDesc": "We recommend renting a car. Parking is available at both the church and the hacienda.",
+      "thingsToDo": "Things to Do",
+      "thingsToDoDesc": "If you're extending your stay, these are a few corners we love:",
+      "attractions": [
+        "Puente Nuevo — Ronda's iconic bridge over El Tajo gorge",
+        "Bodegas de Ronda — Vineyards in the hills",
+        "Baños Árabes — The old Arab baths",
+        "Setenil de las Bodegas — A village built into the rock",
+        "Sierra de Grazalema — Whitewashed villages and mountain air"
+      ],
+      "questions": "Questions?",
+      "questionsDesc": "Do write to us if you need any help planning your trip.",
+      "hotels": [
+        {
+          "name": "Parador de Ronda",
+          "rating": "4 Stars",
+          "distance": "5 min from the ceremony",
+          "note": "Right on the edge of the gorge"
+        },
+        {
+          "name": "Hotel Catalonia Ronda",
+          "rating": "4 Stars",
+          "distance": "10 min from the venue",
+          "note": "Rooftop pool with valley views"
+        },
+        {
+          "name": "La Fuente de la Higuera",
+          "rating": "Boutique",
+          "distance": "15 min from the venue",
+          "note": "A restored olive mill in the countryside"
+        }
+      ]
+    },
+    "welcome": {
+      "title": "Welcome!",
+      "description": "We warmly invite you to celebrate our day with us. We can't wait to share this unforgettable moment with our favourite people."
+    },
+    "faq": {
+      "preTitle": "Questions?",
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Will there be food?",
+          "answer": "Yes, a full dinner and drinks will be served throughout the reception."
+        },
+        {
+          "question": "Is there parking?",
+          "answer": "Yes, parking is available at Hacienda La Rosaleda. Please follow the signage on arrival."
+        }
+      ]
+    },
+    "footer": {
+      "madeWith": "Made with",
+      "forOurDay": "for our special day",
+      "by": "by"
+    },
+    "extras": {
+      "tagline": "You are invited\nto our wedding",
+      "countdownTitle": "Countdown",
+      "countdownSubtitle": "The big day is getting closer…",
+      "countdownMessage": "Let's celebrate the beginning of the\n loveliest chapter of  our story.",
+      "daysLabel": "Days",
+      "hoursLabel": "Hours",
+      "minutesLabel": "Minutes",
+      "glimpseTitle": "A Glimpse",
+      "journeyTitle": "Our Story",
+      "orderTitle": "Order of Events",
+      "orderSubtitle": "Our Special Day",
+      "orderEvents": [
+        {
+          "title": "Ceremony",
+          "phrase": "Iglesia de Santa María la Blanca"
+        },
+        {
+          "title": "Reception",
+          "phrase": "Hacienda La Rosaleda"
+        }
+      ],
+      "eventSubtitle": "Join us to celebrate",
+      "eventTitle": "Event Details",
+      "ceremonyLabel": "The ceremony",
+      "ceremonyTimePrefix": "at",
+      "openMaps": "Open in Google Maps",
+      "addCalendar": "Add to Calendar"
+    }
+  },
+  "es": {
+    "hero": {
+      "tapToOpen": "Toca para abrir",
+      "gettingMarried": "Nos Casamos",
+      "date": "12 de Junio de 2027",
+      "confirmAttendance": "Estás invitado/a a nuestra boda",
+      "scrollDown": "DESLIZA HACIA ABAJO",
+      "names": "Valentina  &  Mateo"
+    },
+    "countdown": {
+      "title": "Contando los Días",
+      "subtitle": "\n",
+      "days": "días",
+      "hours": "horas",
+      "minutes": "minutos",
+      "seconds": "segundos"
+    },
+    "invitation": {
+      "subtitle": "Estás Invitado",
+      "title": "Junto a nuestras queridas familias\nnos complace invitarte\na acompañarnos en nuestro gran día"
+    },
+    "ourStory": {
+      "journey": "",
+      "title": "Nuestra Historia",
+      "events": [
+        {
+          "year": "2019",
+          "title": "El Encuentro",
+          "text": "Un patio encalado en Ronda, una copa de vino derramada y una conversación que duró hasta que el jazmín cerró sus flores."
+        },
+        {
+          "year": "2022",
+          "title": "La Aventura",
+          "text": "Mañanas lentas, carreteras entre olivos y un pequeño piso lleno de flores que siempre olvidábamos regar."
+        },
+        {
+          "year": "2024",
+          "title": "La Pregunta",
+          "text": "En el puente viejo al amanecer, con el valle aún dormido, una pregunta — y el sí más fácil del mundo."
+        },
+        {
+          "year": "2027",
+          "title": "La Boda",
+          "text": "Y ahora, rodeados de todos los que queremos, comenzamos el capítulo que llevábamos escribiendo desde siempre."
+        }
+      ]
+    },
+    "ourJourney": {
+      "title": "Nuestro Viaje",
+      "subtitle": "Una historia de amor en unos pocos capítulos",
+      "events": [
+        {
+          "year": "2019",
+          "title": "El Encuentro",
+          "text": "Un patio encalado en Ronda, una copa de vino derramada y una conversación que duró hasta que el jazmín cerró sus flores."
+        },
+        {
+          "year": "2022",
+          "title": "La Aventura",
+          "text": "Mañanas lentas, carreteras entre olivos y un pequeño piso lleno de flores que siempre olvidábamos regar."
+        },
+        {
+          "year": "2024",
+          "title": "La Pregunta",
+          "text": "En el puente viejo al amanecer, con el valle aún dormido, una pregunta — y el sí más fácil del mundo."
+        },
+        {
+          "year": "2027",
+          "title": "La Boda",
+          "text": "Y ahora, rodeados de todos los que queremos, comenzamos el capítulo que llevábamos escribiendo desde siempre."
+        }
+      ]
+    },
+    "dayProgram": {
+      "label": "El Programa",
+      "title": "Nuestro Día",
+      "subtitle": "Sábado, 12 de junio de 2027 · Ronda, Málaga",
+      "events": [
+        {
+          "time": "15:30",
+          "title": "Llegada",
+          "description": "Bebida de bienvenida en los jardines"
+        },
+        {
+          "time": "16:00",
+          "title": "Ceremonia",
+          "description": "Iglesia de Santa María la Blanca"
+        },
+        {
+          "time": "17:30",
+          "title": "Cóctel",
+          "description": "Aperitivos y cava en la terraza"
+        },
+        {
+          "time": "19:30",
+          "title": "Cena",
+          "description": "Bajo los olivos de La Rosaleda"
+        },
+        {
+          "time": "22:00",
+          "title": "Primer Baile",
+          "description": "Seguido del corte de la tarta"
+        },
+        {
+          "time": "22:30",
+          "title": "La Fiesta",
+          "description": "A bailar bajo los farolillos"
+        },
+        {
+          "time": "02:00",
+          "title": "Despedida",
+          "description": "Recena y hasta pronto"
+        }
+      ]
+    },
+    "gifts": {
+      "title": "Programa del Día",
+      "description": " ",
+      "description2": "Para quienes deseen honrarnos con un regalo, hemos preparado con cariño una lista que nos ayudará a comenzar este nuevo capítulo juntos.",
+      "viewGiftList": "Ver Lista de Regalos",
+      "downloadHere": "Consultar la lista aquí ↗",
+      "sectionTitle": "Orden del Evento",
+      "sectionSubtitle": "Así se desarrollará nuestro día especial",
+      "event1Title": "La Ceremonia",
+      "event1Desc": "Un momento muy especial en la iglesia, rodeados de familia y amigos.",
+      "event1Location": "📍 Iglesia de Santa María la Blanca",
+      "event2Title": "La Recepción",
+      "event2Desc": "Una celebración de amor, buena comida, música y baile en la hacienda.",
+      "event2Location": "📍 Hacienda La Rosaleda",
+      "event3Title": "La Fiesta",
+      "event3Desc": "Una noche de baile y alegría bajo el cielo andaluz.",
+      "event3Location": "📍 Hacienda La Rosaleda"
+    },
+    "registry": {
+      "label": "Con Gratitud",
+      "title": "Lista de Regalos",
+      "intro": "Vuestra presencia en nuestra boda es el mayor regalo de todos.",
+      "intro2": "Sin embargo, si deseáis obsequiarnos con un regalo, una aportación para nuestro nuevo camino juntos sería profundamente apreciada.",
+      "showDetails": "Ver Detalles",
+      "hideDetails": "Ocultar Detalles",
+      "bankTitle": "Datos Bancarios",
+      "bankNote": "Si lo prefieres, puedes enviarnos tu regalo directamente.",
+      "bankFields": [
+        {
+          "label": "Titular",
+          "value": "Valentina & Mateo Ruiz"
+        },
+        {
+          "label": "Banco",
+          "value": "Banco Santander"
+        },
+        {
+          "label": "IBAN",
+          "value": "ES12 3456 7890 1234 5678 9012"
+        },
+        {
+          "label": "Concepto",
+          "value": "Regalo de boda"
+        }
+      ],
+      "copied": "Copiado",
+      "copy": "Copiar"
+    },
+    "accommodation": {
+      "label": "Dónde Alojarse",
+      "title": "Alojamiento",
+      "intro": "Ronda se disfruta con calma. Hemos reunido algunos de nuestros lugares favoritos para descansar, todos muy cerca de la hacienda.",
+      "hotels": [
+        {
+          "name": "Parador de Ronda",
+          "tier": "Clásico junto al tajo",
+          "distance": "9 min de la iglesia",
+          "description": "Sobre el desfiladero, con terrazas blancas y el mejor atardecer del pueblo.",
+          "price": "desde 180 EUR / noche",
+          "code": "VALMAT27",
+          "url": "https://www.google.com/maps/search/Parador+de+Ronda"
+        },
+        {
+          "name": "Hotel Catalonia Ronda",
+          "tier": "Tranquilo y céntrico",
+          "distance": "12 min de la iglesia",
+          "description": "Piscina en la azotea y el casco antiguo justo al salir por la puerta.",
+          "price": "desde 140 EUR / noche",
+          "url": "https://www.google.com/maps/search/Hotel+Catalonia+Ronda"
+        },
+        {
+          "name": "Cortijo La Rosaleda",
+          "tier": "En la finca",
+          "distance": "En el mismo lugar",
+          "description": "Unas pocas habitaciones encaladas entre olivos, para quien se quede hasta tarde.",
+          "price": "desde 210 EUR / noche",
+          "url": "https://www.google.com/maps/search/Ronda+Malaga"
+        }
+      ],
+      "codeLabel": "Código de reserva",
+      "bookLabel": "Ver y reservar",
+      "copied": "Código copiado",
+      "note": "Las habitaciones están reservadas a nuestro nombre hasta el 1 de abril de 2027."
+    },
+    "details": {
+      "subtitle": "Dónde Acompañarnos",
+      "title": "Detalles del Evento",
+      "description": "Estamos deseando celebrar este día tan especial contigo. Aquí tienes toda la información.",
+      "ceremony": "Ceremonia",
+      "ceremonyDesc": "Acompáñanos mientras nos damos el sí, rodeados de nuestros seres queridos.",
+      "openMaps": "Abrir en Maps",
+      "addCalendar": "Añadir al Calendario",
+      "dressCode": "Código de Vestimenta",
+      "breakfastLabel": "Recepción de Bienvenida",
+      "breakfastDesc": "Se servirán refrescos a la llegada",
+      "arrivalTitle": "Llegada y Aparcamiento",
+      "parkingInfo": "Hay aparcamiento disponible en",
+      "parkingStreet": "Hacienda La Rosaleda",
+      "parkingExtra": ", con espacio suficiente para todos los invitados.",
+      "importantNote": "Nota Importante",
+      "parkingRestriction": "Por favor, sigue las indicaciones del recinto a la llegada y utiliza las zonas designadas para aparcar.",
+      "carpoolNote": "Os animamos a compartir coche siempre que sea posible.",
+      "ceremonyLabel": "Ceremonia",
+      "ceremonyVenueName": "Iglesia de Santa María la Blanca",
+      "ceremonyAddress": "Calle de las Azucenas 12, 29400 Ronda, Málaga, España",
+      "receptionLabel": "Recepción",
+      "receptionVenueName": "Hacienda La Rosaleda",
+      "receptionAddress": "Carretera de los Olivos km 4, 29400 Ronda, Málaga, España"
+    },
+    "menu": {
+      "label": "En La Mesa",
+      "title": "El Menú",
+      "intro": "Una larga cena andaluza bajo los olivos, servida con calma y con cariño.",
+      "courses": [
+        {
+          "course": "Para Empezar",
+          "name": "Aperitivo en el Jardín",
+          "description": "Jamón ibérico, aceitunas aliñadas, ajoblanco y una copa de cava."
+        },
+        {
+          "course": "Principal",
+          "name": "Cordero al Horno",
+          "description": "Con patatas al romero y verduras de primavera glaseadas."
+        },
+        {
+          "course": "Dulce",
+          "name": "Tarta Nupcial y Petits Fours",
+          "description": "Bizcocho de vainilla y flor de saúco, con café y vino dulce."
+        }
+      ],
+      "note": "Tenemos menús vegetarianos, veganos y para alergias — indícanoslo en tu confirmación."
+    },
+    "thingsToDo": {
+      "label": "Mientras Estás Aquí",
+      "title": "Qué Hacer",
+      "intro": "Algunos de nuestros rincones favoritos de Ronda, por si te quedas unos días.",
+      "places": [
+        {
+          "tag": "Emblema",
+          "name": "Puente Nuevo",
+          "description": "El famoso puente sobre el Tajo — precioso al atardecer.",
+          "distance": "5 min del casco antiguo"
+        },
+        {
+          "tag": "Vino",
+          "name": "Bodegas Descalzos Viejos",
+          "description": "Una cata entre viñedos con vistas al valle.",
+          "distance": "10 min en coche"
+        },
+        {
+          "tag": "Escapada",
+          "name": "Setenil de las Bodegas",
+          "description": "Casas blancas bajo la roca — ideal para un almuerzo tranquilo.",
+          "distance": "20 min en coche"
+        }
+      ]
+    },
+    "transport": {
+      "title": "Cómo Llegar",
+      "subtitle": "Transporte y Llegadas",
+      "cards": [
+        {
+          "title": "Autobús",
+          "when": "12 DE JUNIO",
+          "detail": "Desde la Plaza de Ronda",
+          "note": "Los autobuses salen a las 15:00 y regresan desde Hacienda La Rosaleda a la 01:00."
+        },
+        {
+          "title": "Aparcamiento y Taxis",
+          "when": "TODO EL DÍA",
+          "detail": "Aparcamiento gratuito",
+          "note": "Los taxis son limitados en Ronda — recomendamos reservar la vuelta con antelación."
+        }
+      ]
+    },
+    "dressCode": {
+      "subtitle": "Unas pequeñas indicaciones",
+      "men": "Hombres",
+      "menCode": "Elegante",
+      "menDesc": "Elegante",
+      "women": "Mujeres",
+      "womenCode": "Elegante",
+      "womenDesc": "Elegante",
+      "note": "",
+      "title": "Código de Vestimenta",
+      "dressCodeLabel": "Elegante",
+      "description": "Una ocasión tan especial merece el look más elegante. El color blanco en los vestidos y el azul marino en (chaquetas y pantalón) quedan reservados para los novios."
+    },
+    "rsvp": {
+      "subtitle": "Sé Nuestro Invitado",
+      "title": "RSVP",
+      "confirmAttendance": "Confirma tu asistencia",
+      "deadline": "Por favor confirma antes del 1 de mayo de 2027. ",
+      "thankYouTitle": "Gracias por confirmar tu asistencia",
+      "thankYouDesc1": "Nos hace muchísima ilusión saber que nos acompañarás en este día tan especial.",
+      "thankYouDesc2": "Gracias por formar parte de nuestra historia.",
+      "thankYouVenue": "Nos vemos el 12 de Junio.",
+      "thankYouSignature": "Valentina & Mateo",
+      "addCalendar": "Añadir al calendario",
+      "cantAttendNote": "Si por algún motivo no puedes acompañarnos, te agradeceríamos mucho que nos lo hicieras saber con antelación. Puedes contactarnos por WhatsApp.",
+      "declineTitle": "Te echaremos de menos",
+      "declineDesc1": "Gracias por avisarnos. Entendemos que no podrás acompañarnos.",
+      "declineDesc2": "Estarás en nuestros pensamientos, esperamos verte muy pronto.",
+      "submitAnother": "Enviar Otra Respuesta",
+      "fullName": "Nombre Completo *",
+      "fullNamePlaceholder": "Tu nombre completo",
+      "email": "Correo Electrónico *",
+      "emailPlaceholder": "tu@email.com",
+      "attending": "¿Podrás acompañarnos? *",
+      "accept": "Sí, allí estaré",
+      "decline": "Lamentablemente No",
+      "guests": "Número de Invitados",
+      "guest": "Invitado",
+      "guestsLabel": "Invitados",
+      "dietary": {
+        "title": "Alergias e intolerancias alimentarias",
+        "description": "Es muy importante para nosotros conocer cualquier restricción alimentaria. Marca todas las que apliquen:",
+        "glutenFree": "Sin gluten / Celíaco",
+        "lactoseFree": "Sin lactosa",
+        "vegetarian": "Vegetariano",
+        "vegan": "Vegano",
+        "nutAllergy": "Alergia a los frutos secos",
+        "fruitAllergy": "Alergia a la fruta",
+        "otherLabel": "Otras alergias o restricciones:",
+        "otherPlaceholder": "Por ejemplo: alergias específicas, intolerancias..."
+      },
+      "message": "Mensaje para los Novios",
+      "messagePlaceholder": "Comparte tus mejores deseos...",
+      "sending": "Enviando...",
+      "send": "Enviar Confirmación",
+      "mealLabel": "Elección de Menú *",
+      "mealPlaceholder": "Selecciona tu menú",
+      "mealMeat": "Carne",
+      "mealFish": "Pescado",
+      "mealVegan": "Vegano",
+      "mealVegetarian": "Vegetariano",
+      "mealGluten": "Sin gluten",
+      "mealAllergies": "Alergias",
+      "allergiesLabel": "Alergias / Restricciones",
+      "allergiesPlaceholder": "Cuéntanos sobre cualquier alergia o restricción...",
+      "companionsTitle": "Acompañantes",
+      "companionsDescription": "Debido al aforo limitado, cada reserva incluye hasta dos personas, con especial consideración para la familia más cercana.",
+      "addAdult": "Añadir adulto",
+      "addChild": "Añadir niño",
+      "adultsCount": "Adultos",
+      "childrenCount": "Niños",
+      "adultLabel": "Adulto",
+      "childLabel": "Niño",
+      "companionNamePlaceholder": "Nombre completo",
+      "companionAllergiesPlaceholder": "Alergias / restricciones (opcional)",
+      "validationPrimaryMeal": "Por favor selecciona tu menú",
+      "validationCompanion": "Cada acompañante necesita un nombre y un menú"
+    },
+    "travel": {
+      "subtitle": "Planifica tu Visita",
+      "title": "Viaje y Alojamiento",
+      "description": "Queremos que tu visita sea lo más cómoda posible. Aquí tienes algunas recomendaciones.",
+      "whereToStay": "Dónde Alojarse",
+      "gettingThere": "Cómo Llegar",
+      "byAir": "En Avión",
+      "byAirDesc": "El aeropuerto de Málaga (AGP) es la puerta de entrada más cercana, a 1h40 en coche de Ronda. Recomendamos reservar con antelación.",
+      "byCar": "En Coche",
+      "byCarDesc": "Recomendamos alquilar coche. Hay aparcamiento disponible en la iglesia y en la hacienda.",
+      "thingsToDo": "Qué Hacer",
+      "thingsToDoDesc": "Si prolongas tu estancia, estos son algunos rincones que nos encantan:",
+      "attractions": [
+        "Puente Nuevo — El puente icónico sobre el Tajo",
+        "Bodegas de Ronda — Viñedos entre montañas",
+        "Baños Árabes — Los antiguos baños de la ciudad",
+        "Setenil de las Bodegas — Un pueblo tallado en la roca",
+        "Sierra de Grazalema — Pueblos blancos y aire de montaña"
+      ],
+      "questions": "¿Preguntas?",
+      "questionsDesc": "No dudes en escribirnos si necesitas ayuda para organizar tu viaje.",
+      "hotels": [
+        {
+          "name": "Parador de Ronda",
+          "rating": "4 Estrellas",
+          "distance": "5 min de la ceremonia",
+          "note": "Justo al borde del Tajo"
+        },
+        {
+          "name": "Hotel Catalonia Ronda",
+          "rating": "4 Estrellas",
+          "distance": "10 min del lugar",
+          "note": "Piscina en la azotea con vistas al valle"
+        },
+        {
+          "name": "La Fuente de la Higuera",
+          "rating": "Boutique",
+          "distance": "15 min del lugar",
+          "note": "Un antiguo molino de aceite restaurado"
+        }
+      ]
+    },
+    "welcome": {
+      "title": "¡Bienvenidos!",
+      "description": "Os invitamos con cariño a celebrar nuestro día con nosotros. Esperamos compartir este momento inolvidable con las personas más especiales."
+    },
+    "faq": {
+      "preTitle": "¿Preguntas?",
+      "title": "Preguntas Frecuentes",
+      "items": [
+        {
+          "question": "¿Habrá comida?",
+          "answer": "Sí, se servirá una cena completa y bebidas durante la recepción."
+        },
+        {
+          "question": "¿Hay aparcamiento?",
+          "answer": "Sí, hay aparcamiento disponible en Hacienda La Rosaleda. Por favor sigue la señalización a tu llegada."
+        }
+      ]
+    },
+    "footer": {
+      "madeWith": "Hecho con",
+      "forOurDay": "para nuestro día especial",
+      "by": "por"
+    },
+    "extras": {
+      "tagline": "Estás invitado\na nuestra boda",
+      "countdownTitle": "Cuenta Atrás",
+      "countdownSubtitle": "El gran día está cada vez más cerca…",
+      "countdownMessage": "Celebremos el comienzo del\n capítulo más bonito de  nuestra historia.",
+      "daysLabel": "Días",
+      "hoursLabel": "Horas",
+      "minutesLabel": "Minutos",
+      "glimpseTitle": "Un Vistazo",
+      "journeyTitle": "Nuestra Historia",
+      "orderTitle": "Orden del Evento",
+      "orderSubtitle": "Nuestro Día Especial",
+      "orderEvents": [
+        {
+          "title": "Ceremonia",
+          "phrase": "Iglesia de Santa María la Blanca"
+        },
+        {
+          "title": "Recepción",
+          "phrase": "Hacienda La Rosaleda"
+        }
+      ],
+      "eventSubtitle": "Acompáñanos a celebrar",
+      "eventTitle": "Detalles del Evento",
+      "ceremonyLabel": "La ceremonia",
+      "ceremonyTimePrefix": "a las",
+      "openMaps": "Abrir en Google Maps",
+      "addCalendar": "Añadir al Calendario"
+    }
+  }
+}

@@ -1,0 +1,688 @@
+/* Maison geometry and typography, with Acta's burgundy/gold materials. */
+:root {
+  color-scheme: dark;
+  --background: 347 58% 13%;
+  --foreground: 39 60% 89%;
+  --card: 346 52% 17%;
+  --card-foreground: 39 60% 89%;
+  --popover: 346 52% 17%;
+  --popover-foreground: 39 60% 89%;
+  --primary: 40 66% 69%;
+  --primary-foreground: 347 58% 13%;
+  --secondary: 346 40% 23%;
+  --secondary-foreground: 39 60% 89%;
+  --muted: 346 35% 23%;
+  --muted-foreground: 38 39% 74%;
+  --accent: 346 40% 25%;
+  --accent-foreground: 40 66% 75%;
+  --border: 39 30% 37%;
+  --input: 39 30% 37%;
+  --ring: 40 66% 69%;
+  --wedding-cream: 347 58% 13%;
+  --wedding-paper: 346 52% 17%;
+  --wedding-blush: 346 40% 23%;
+  --wedding-sage: 346 35% 23%;
+  --wedding-accent: 39 46% 59%;
+  --wedding-text: 39 60% 89%;
+  --wedding-olive: 40 58% 73%;
+  --wedding-gold: 40 66% 69%;
+  --wedding-champagne: 346 42% 20%;
+  --wedding-ivory: 347 58% 13%;
+  --wedding-warm: 38 39% 74%;
+  --hero-ink: 350 51% 22%;
+}
+html,
+body,
+#root {
+  background: #340912;
+  color: #f3e6d1;
+}
+section {
+  background-color: #3c101c;
+}
+section:nth-of-type(even) {
+  background-color: #340912;
+}
+section[style*='linen.svg'] {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 2px,
+      rgba(10, 0, 3, 0.13) 2px 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 2px,
+      rgba(218, 174, 105, 0.025) 2px 3px
+    ) !important;
+  background-size: auto !important;
+  background-repeat: repeat !important;
+}
+[class*='bg-[#F4EEE5]'] {
+  background-color: #3c101c !important;
+}
+[class*='text-[#6B655F]'],
+[class*='text-[#B8B1A9]'] {
+  color: #e9c477 !important;
+}
+[class*='bg-white/'] {
+  background-color: rgba(113, 48, 58, 0.22) !important;
+}
+[class*='border-white/'] {
+  border-color: rgba(216, 181, 120, 0.3) !important;
+}
+.bg-white {
+  background-color: #471722;
+  border: 1px solid rgba(216, 181, 120, 0.4);
+}
+form label,
+form .font-rsvp-label {
+  font-family: Alice, serif;
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+/* The longer Vietnamese event labels need to wrap inside Maison's arch. */
+[class*='top-[30%]'][class*='overflow-y-auto'] {
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+[class*='top-[30%]'] .whitespace-nowrap {
+  white-space: normal;
+  justify-content: center;
+  flex-wrap: wrap;
+  letter-spacing: 0.12em;
+}
+[class*='top-[30%]'] .font-display {
+  color: #ecd9ba;
+}
+.text-wedding-text\/60,
+.text-wedding-text\/70,
+.text-wedding-olive\/70 {
+  color: #d9c5ac;
+}
+.font-citadel:not(.hero-names) {
+  color: #e9c477;
+}
+.hero-ink,
+.hero-ink * {
+  color: #55222a !important;
+}
+.hero-stage {
+  background-color: #340912;
+  /* Short/landscape screens scroll the cover instead of squeezing its text. */
+  height: max(640px, 100svh);
+  height: max(640px, 100dvh);
+}
+.awaiting-open .hero-copy,
+.awaiting-open .hero-scroll {
+  opacity: 0 !important;
+  animation: none !important;
+}
+html:not(.awaiting-open) .hero-copy {
+  animation: none !important;
+  opacity: 1;
+}
+html:not(.awaiting-open) .hero-scroll {
+  animation: none !important;
+  opacity: 1;
+}
+/* Reveal the complete invitation together; remove the inherited 2.8s name delay. */
+.hero-copy-visible .hero-artboard > *,
+.hero-copy-visible .hero-artboard > * * {
+  animation: none !important;
+  transition-delay: 0s !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+.hero-copy-visible .hero-artboard > * {
+  transform: none !important;
+}
+footer {
+  background-color: #340912 !important;
+}
+/* Extend artwork behind the notch; keep controls clear of system gestures. */
+@media (max-width: 600px) {
+  .hero-scroll {
+    bottom: max(2rem, env(safe-area-inset-bottom));
+  }
+  button.fixed {
+    right: max(1.5rem, env(safe-area-inset-right));
+    bottom: calc(1.5rem + env(safe-area-inset-bottom));
+  }
+}
+input,
+textarea,
+[role='combobox'] {
+  background-color: #471722 !important;
+  color: #f3e6d1 !important;
+  border-color: #957142 !important;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #c6ad91 !important;
+}
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #e9c477;
+  outline-offset: 4px;
+}
+#embroidered-timeline img {
+  object-fit: fill;
+}
+#embroidered-timeline p {
+  color: #e5d1b7;
+}
+#embroidered-timeline h3 {
+  color: #f3d28f !important;
+}
+img[src*='corporate/report.webp'],
+img[src*='corporate/attire.webp'],
+img[src*='corporate/hall.webp'] {
+  filter: drop-shadow(0 7px 10px rgba(10, 0, 3, 0.2));
+}
+img[src*='menu-title-sticker'] {
+  filter: sepia(1) saturate(1.8) brightness(1.25);
+}
+@font-face {
+  font-family: 'Maison Script';
+  src: url('./media/great-vibes-vi.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range:
+    U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1,
+    U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329,
+    U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Maison Script';
+  src: url('./media/great-vibes-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: Alice;
+  src: url('../fonts/noto-serif-regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+.font-citadel {
+  font-family: 'Maison Script', cursive !important;
+}
+.hero-stage > img {
+  object-fit: fill !important;
+}
+.hero-artboard {
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  transform: none;
+}
+.hero-heading {
+  top: 27%;
+  left: 17%;
+  width: 66%;
+  font-size: clamp(10px, 2.8cqw, 14px);
+  line-height: 1.8;
+  white-space: pre-line;
+  letter-spacing: 0.1em;
+}
+.hero-names {
+  top: 36%;
+  font-size: clamp(42px, min(13.6cqw, 8cqh), 74px);
+  line-height: 1.3 !important;
+}
+.hero-names > span > span {
+  line-height: 1.3 !important;
+}
+.hero-divider {
+  top: 73%;
+}
+.hero-date {
+  top: 78%;
+  font-size: clamp(11px, 2.8cqw, 16px);
+  letter-spacing: 0.1em;
+}
+.hero-recipient {
+  position: absolute;
+  top: 62%;
+  left: 12%;
+  width: 76%;
+  text-align: center;
+  color: #55222a;
+}
+.hero-recipient-label {
+  margin: 0 0 8px;
+  font-family: Alice, serif;
+  font-size: clamp(10px, 2.8cqw, 14px);
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+.hero-recipient-name {
+  margin: 0;
+  font-family: 'Maison Script', cursive;
+  font-size: clamp(24px, min(8cqw, 4.2cqh), 38px);
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0;
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+.hero-motto,
+.hero-event-meta {
+  position: absolute;
+  left: 17%;
+  width: 66%;
+  margin: 0;
+  font-family: Alice, serif;
+  color: #55222a;
+  font-size: clamp(9px, 2.5cqw, 13px);
+  line-height: 1.7;
+  text-align: center;
+}
+.countdown-section {
+  container-type: inline-size;
+  padding: 48px 16px 44px;
+  background: #3c101c;
+  text-align: center;
+}
+.countdown-heading {
+  display: block;
+  margin: 0 0 28px;
+}
+.countdown-heading h2 {
+  margin: 0 0 14px;
+  padding: 0 4px;
+  font-size: clamp(34px, 10cqw, 50px);
+  line-height: 1.35;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.countdown-heading p {
+  margin: 0;
+  color: #dfc7a2;
+  font:
+    italic 12px/1.8 Alice,
+    serif;
+  text-wrap: balance;
+}
+.countdown-stage {
+  display: grid;
+  grid-template-columns: clamp(26px, 9%, 42px) minmax(0, 1fr) clamp(
+      26px,
+      9%,
+      42px
+    );
+  column-gap: clamp(10px, 3%, 18px);
+  row-gap: 24px;
+  align-items: stretch;
+}
+.countdown-column {
+  display: block;
+  position: static;
+  width: 100%;
+  height: 100%;
+  min-height: 230px;
+  object-fit: fill;
+  grid-row: 1 / 3;
+  pointer-events: none;
+}
+.countdown-column-left {
+  grid-column: 1;
+}
+.countdown-column-right {
+  grid-column: 3;
+}
+.countdown-clock {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+  padding-top: 25px;
+}
+.countdown-unit {
+  min-width: 0;
+  padding: 0 4px;
+}
+.countdown-unit + .countdown-unit {
+  border-left: 1px solid #d8b57855;
+}
+.countdown-value {
+  display: block;
+  font:
+    38px/1.2 Alice,
+    serif;
+  font-size: clamp(25px, 9cqw, 42px);
+  color: #e9c477;
+  font-variant-numeric: tabular-nums;
+}
+.countdown-label {
+  display: block;
+  margin-top: 12px;
+  font:
+    10px/1.5 Alice,
+    serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #d8b578;
+}
+.countdown-message {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 25px;
+  color: #ecdcc4;
+  font:
+    italic 13px/1.9 Alice,
+    serif;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+#embroidered-timeline [class*='aspect-[1149/1920]'] {
+  min-height: 700px;
+}
+/* Long labels may wrap; ornamental art never establishes the text width. */
+section h2,
+section h3 {
+  text-wrap: balance;
+}
+section p {
+  overflow-wrap: break-word;
+}
+@media (max-width: 360px) {
+  .countdown-section {
+    padding-inline: 12px;
+  }
+  .countdown-stage {
+    column-gap: 10px;
+  }
+  .countdown-message {
+    font-size: 12px;
+  }
+}
+.hero-motto {
+  top: 58%;
+}
+.hero-event-meta {
+  top: 83%;
+}
+.anniversary-section {
+  position: relative;
+  overflow: hidden;
+  padding: 72px 8% 64px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at 50% 15%,
+    #65232d 0,
+    #3c101c 55%,
+    #340912 100%
+  );
+}
+.anniversary-medallion {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  width: 168px;
+  height: 168px;
+  margin: 0 auto 32px;
+  border: 1px solid #bc9458;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 7px #3c101c,
+    0 0 0 8px #bc945866;
+}
+.anniversary-medallion > span:first-child {
+  margin-top: -12px;
+  font:
+    126px/1.1 Georgia,
+    serif;
+  background: linear-gradient(
+    135deg,
+    #a77d3c,
+    #fff0c3 42%,
+    #c69b57 65%,
+    #ebcf92
+  );
+  color: #e9c477;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.anniversary-medallion > span:last-child {
+  font:
+    10px/1.5 Alice,
+    serif;
+  letter-spacing: 0.08em;
+  color: #e9c477;
+}
+.anniversary-community {
+  margin: 0 auto 22px;
+  max-width: 290px;
+  font:
+    12px/1.9 Alice,
+    serif;
+  color: #d8b578;
+}
+.anniversary-section h2 {
+  margin: 0 0 22px;
+  font-size: clamp(38px, 10vw, 52px);
+  line-height: 1.3;
+}
+.anniversary-message,
+.anniversary-invitation {
+  max-width: 310px;
+  margin: 0 auto 18px;
+  font:
+    14px/1.9 Alice,
+    serif;
+  color: #f3e6d1;
+  text-wrap: pretty;
+}
+.anniversary-invitation {
+  color: #d9c5ac;
+  font-size: 13px;
+}
+.anniversary-values {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 36px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #d8b57855;
+  max-width: 330px;
+  color: #e9c477;
+  font:
+    15px/1.5 Alice,
+    serif;
+}
+.anniversary-values span {
+  flex: 1;
+}
+.anniversary-values span + span {
+  border-left: 1px solid #d8b57855;
+}
+.event-information {
+  padding: 24px 8px 40px;
+  background: #340912;
+  text-align: center;
+}
+.event-card {
+  position: relative;
+  container-type: inline-size;
+  min-height: 820px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 165px 17% 90px;
+}
+.event-card-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+.event-card-copy {
+  position: relative;
+  width: 100%;
+}
+.event-card-eyebrow {
+  margin: 0 0 16px;
+  color: #d8b578;
+  font:
+    11px/1.8 Alice,
+    serif;
+  letter-spacing: 0.06em;
+}
+.event-card h2 {
+  margin: 0 0 28px;
+  font-size: clamp(30px, 9cqw, 44px);
+  line-height: 1.4;
+}
+.event-card-date {
+  margin: 0 0 10px;
+  color: #f3d28f;
+  font:
+    30px/1.4 Alice,
+    serif;
+  letter-spacing: 0.01em;
+}
+.event-card-time {
+  margin: 0;
+  font:
+    13px/1.8 Alice,
+    serif;
+  color: #f3e6d1;
+}
+.event-card-divider {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: #d8b57899;
+  margin: 26px auto;
+}
+.event-card-venue {
+  margin: 0 0 4px;
+  font:
+    38px/1.4 Alice,
+    serif;
+  color: #e9c477;
+}
+.event-card-venue-type {
+  margin: 0 0 16px;
+  font:
+    11px/1.8 Alice,
+    serif;
+  color: #d8b578;
+}
+.event-card-address {
+  font:
+    14px/1.9 Alice,
+    serif;
+  color: #f3e6d1;
+}
+.event-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 26px 0 22px;
+}
+.event-link {
+  display: inline-flex;
+  flex: 1 0 90px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid #d8b57888;
+  border-radius: 24px;
+  color: #f3d28f;
+  font:
+    12px/1.5 Alice,
+    serif;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+.event-link:hover {
+  background: #e9c47717;
+  border-color: #e9c477;
+}
+.event-card-note {
+  margin: 0;
+  font:
+    10px/1.8 Alice,
+    serif;
+  color: #d8b578;
+}
+@media (max-width: 360px) {
+  .event-card {
+    padding-left: 17%;
+    padding-right: 17%;
+  }
+  .event-card h2 {
+    font-size: 30px;
+  }
+  .event-card-date {
+    font-size: 27px;
+  }
+  .event-card-actions {
+    gap: 8px;
+  }
+  .event-link {
+    flex-basis: 80px;
+    font-size: 11px;
+  }
+  .anniversary-values {
+    font-size: 13px;
+  }
+}
+[aria-label='Language'] {
+  display: none !important;
+}
+a[href='#pending'] {
+  pointer-events: none;
+  opacity: 0.85;
+  text-decoration: none;
+}
+button[disabled] {
+  opacity: 0.8;
+  cursor: default;
+}
+[aria-label^='Sao chép'] {
+  display: none !important;
+}
+[data-local-status] {
+  font:
+    14px/1.7 'Alice',
+    serif;
+  margin-top: 18px;
+  color: #e9c477;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-copy,
+  .hero-scroll {
+    animation: none !important;
+  }
+}

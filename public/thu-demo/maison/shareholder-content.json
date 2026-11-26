@@ -1,0 +1,441 @@
+{
+  "hero": {
+    "tapToOpen": "Chạm để mở",
+    "gettingMarried": "Liên minh Cộng đồng\nAffiliate Thực Chiến",
+    "date": "05.12.2026",
+    "confirmAttendance": "Kính mời Quý vị cùng hội ngộ",
+    "scrollDown": "Xem thư mời",
+    "names": "Đại tiệc\n7 năm",
+    "recipientLabel": "Trân trọng kính mời",
+    "recipientName": "Nguyễn Phương Duy",
+    "motto": "Hội tụ – Tôn vinh – Vươn tầm",
+    "meta": "15:00 – 21:00 · TP. Hồ Chí Minh"
+  },
+  "countdown": {
+    "title": "Hẹn ngày hội ngộ",
+    "subtitle": "Thứ Bảy, 05 tháng 12 năm 2026 · 15:00 – 21:00",
+    "days": "Ngày",
+    "hours": "Giờ",
+    "minutes": "Phút",
+    "seconds": "Giây"
+  },
+  "invitation": {
+    "subtitle": "Trân trọng kính mời",
+    "title": "Cùng hội tụ tại đại tiệc kỷ niệm 7 năm\nLiên minh Cộng đồng Affiliate Thực Chiến."
+  },
+  "ourStory": {
+    "journey": "Hành trình 7 năm",
+    "title": "Đồng hành",
+    "events": [
+      {
+        "year": "Hội tụ",
+        "title": "Chung một hành trình",
+        "text": "Bảy năm kết nối những người đồng hành trong Liên minh Cộng đồng Affiliate Thực Chiến."
+      },
+      {
+        "year": "Tri ân",
+        "title": "Trân trọng đồng hành",
+        "text": "Dành lời cảm ơn cho sự tin tưởng, gắn bó và những giá trị mỗi thành viên đã cùng vun đắp."
+      },
+      {
+        "year": "Tôn vinh",
+        "title": "Lan tỏa giá trị",
+        "text": "Cùng nhìn lại hành trình 7 năm kiến tạo và lan tỏa giá trị hạnh phúc."
+      },
+      {
+        "year": "Vươn tầm",
+        "title": "Cùng hướng tương lai",
+        "text": "Gặp gỡ, sẻ chia và nâng ly cho những kết nối bền lâu trên chặng đường phía trước."
+      }
+    ]
+  },
+  "ourJourney": {
+    "title": "Bảy năm đồng hành",
+    "subtitle": "Hội tụ – Tôn vinh – Vươn tầm",
+    "events": [
+      {
+        "year": "Hội tụ",
+        "title": "Chung một hành trình",
+        "text": "Bảy năm kết nối những người đồng hành trong Liên minh Cộng đồng Affiliate Thực Chiến."
+      },
+      {
+        "year": "Tri ân",
+        "title": "Trân trọng đồng hành",
+        "text": "Dành lời cảm ơn cho sự tin tưởng, gắn bó và những giá trị mỗi thành viên đã cùng vun đắp."
+      },
+      {
+        "year": "Tôn vinh",
+        "title": "Lan tỏa giá trị",
+        "text": "Cùng nhìn lại hành trình 7 năm kiến tạo và lan tỏa giá trị hạnh phúc."
+      },
+      {
+        "year": "Vươn tầm",
+        "title": "Cùng hướng tương lai",
+        "text": "Gặp gỡ, sẻ chia và nâng ly cho những kết nối bền lâu trên chặng đường phía trước."
+      }
+    ]
+  },
+  "dayProgram": {
+    "label": "Khung chương trình dự kiến",
+    "title": "Một ngày đáng nhớ",
+    "subtitle": "05.12.2026 · 15:00 – 21:00",
+    "events": [
+      {
+        "time": "Phần I",
+        "title": "Hội tụ",
+        "description": "Đón tiếp, gặp gỡ và kết nối những người đồng hành."
+      },
+      {
+        "time": "Phần II",
+        "title": "Khai tiệc",
+        "description": "Chào mừng đại tiệc kỷ niệm 7 năm của cộng đồng."
+      },
+      {
+        "time": "Phần III",
+        "title": "Nhìn lại",
+        "description": "Chia sẻ hành trình kiến tạo và lan tỏa giá trị hạnh phúc."
+      },
+      {
+        "time": "Phần IV",
+        "title": "Kết nối",
+        "description": "Tri ân, tôn vinh và sẻ chia cùng những người đồng hành."
+      },
+      {
+        "time": "Giao lưu",
+        "title": "Đồng hành",
+        "description": "Gặp gỡ và chia sẻ những câu chuyện của cộng đồng."
+      },
+      {
+        "time": "Phần V",
+        "title": "Nâng ly",
+        "description": "Thưởng tiệc và cùng chúc mừng dấu mốc 7 năm."
+      },
+      {
+        "time": "Khép lại",
+        "title": "Hẹn gặp",
+        "description": "Lưu giữ những khoảnh khắc của ngày hội ngộ."
+      }
+    ]
+  },
+  "gifts": {
+    "title": "Đại tiệc 7 năm",
+    "description": "",
+    "description2": "Cùng hội tụ và chúc mừng hành trình 7 năm của cộng đồng.",
+    "viewGiftList": "Xem tài liệu",
+    "downloadHere": "Tài liệu đang cập nhật",
+    "sectionTitle": "Một ngày đáng nhớ",
+    "sectionSubtitle": "Hội tụ – Tôn vinh – Vươn tầm",
+    "event1Title": "Hội tụ",
+    "event1Desc": "Gặp gỡ những người đồng hành.",
+    "event1Location": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "event2Title": "Tôn vinh",
+    "event2Desc": "Trân trọng những giá trị cùng kiến tạo.",
+    "event2Location": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "event3Title": "Vươn tầm",
+    "event3Desc": "Cùng hướng tới chặng đường phía trước.",
+    "event3Location": "Trung tâm Hội nghị & Tiệc cưới Gala"
+  },
+  "registry": {
+    "label": "Dành cho khách mời",
+    "title": "Lời hẹn hội ngộ",
+    "intro": "Một dấu mốc đặc biệt, một lời mời dành riêng cho những người đồng hành.",
+    "intro2": "Cùng có mặt để làm nên một buổi tiệc ấm áp và đáng nhớ.",
+    "showDetails": "Xem thông tin",
+    "hideDetails": "Thu gọn",
+    "bankTitle": "Thông tin buổi tiệc",
+    "bankNote": "Hội tụ – Tôn vinh – Vươn tầm",
+    "bankFields": [
+      {
+        "label": "Ngày tổ chức",
+        "value": "Thứ Bảy, 05 tháng 12 năm 2026"
+      },
+      {
+        "label": "Thời gian",
+        "value": "15:00 – 21:00"
+      },
+      {
+        "label": "Địa điểm",
+        "value": "Trung tâm Hội nghị & Tiệc cưới Gala"
+      }
+    ],
+    "copied": "Đã sao chép",
+    "copy": "Sao chép"
+  },
+  "accommodation": {
+    "label": "Chuẩn bị cho ngày hội ngộ",
+    "title": "Hẹn gặp tại Gala",
+    "intro": "Một vài thông tin để Quý vị chủ động sắp xếp trước khi đến với đại tiệc.",
+    "hotels": [
+      {
+        "name": "Gala",
+        "tier": "Không gian tổ chức",
+        "distance": "415 Hoàng Văn Thụ",
+        "description": "Trung tâm Hội nghị & Tiệc cưới Gala. 415 Hoàng Văn Thụ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh.",
+        "price": "",
+        "url": "https://www.google.com/maps/search/?api=1&query=Trung%20t%C3%A2m%20H%E1%BB%99i%20ngh%E1%BB%8B%20%26%20Ti%E1%BB%87c%20c%C6%B0%E1%BB%9Bi%20Gala%2C%20415%20Ho%C3%A0ng%20V%C4%83n%20Th%E1%BB%A5%2C%20ph%C6%B0%E1%BB%9Dng%20T%C3%A2n%20S%C6%A1n%20H%C3%B2a%2C%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh"
+      },
+      {
+        "name": "15:00 – 21:00",
+        "tier": "05.12.2026",
+        "distance": "Thứ Bảy",
+        "description": "Đại tiệc diễn ra từ 15:00 đến 21:00. Quý vị chủ động sắp xếp thời gian và di chuyển thuận tiện.",
+        "price": "",
+        "url": "../acta-7-nam.ics?v=6e88f4f6f3"
+      },
+      {
+        "name": "Cùng nhau hội ngộ",
+        "tier": "Trước buổi tiệc",
+        "distance": "Phản hồi thư mời",
+        "description": "Kiểm tra tên trên thư mời và ghi chú nhu cầu hỗ trợ trong phần phản hồi.",
+        "price": "",
+        "url": "#rsvp"
+      }
+    ],
+    "codeLabel": "Thông tin",
+    "bookLabel": "Xem thông tin",
+    "copied": "Đã sao chép",
+    "note": "Hội tụ – Tôn vinh – Vươn tầm. Hẹn gặp Quý vị tại đại tiệc."
+  },
+  "details": {
+    "subtitle": "Trân trọng kính mời",
+    "title": "Thời gian & địa điểm",
+    "description": "Tiệc sinh nhật 7 năm – Liên minh Cộng đồng Affiliate Thực Chiến",
+    "ceremony": "Tiệc sinh nhật 7 năm",
+    "ceremonyDesc": "Cùng nhìn lại hành trình và trao đổi về định hướng phát triển.",
+    "openMaps": "Chỉ đường",
+    "addCalendar": "Lưu lịch",
+    "dressCode": "Trang phục",
+    "breakfastLabel": "Đón tiếp khách mời",
+    "breakfastDesc": "Gặp gỡ và kết nối những người đồng hành.",
+    "arrivalTitle": "Di chuyển & đón tiếp",
+    "parkingInfo": "Thông tin gửi xe tại ",
+    "parkingStreet": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "parkingExtra": " sẽ được Ban tổ chức hướng dẫn.",
+    "importantNote": "Thông tin cần biết",
+    "parkingRestriction": "Vui lòng làm theo hướng dẫn đón tiếp và gửi xe tại địa điểm tổ chức.",
+    "carpoolNote": "Quý vị chủ động sắp xếp di chuyển để thuận tiện tham dự.",
+    "ceremonyLabel": "Tiệc sinh nhật 7 năm",
+    "ceremonyVenueName": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "ceremonyAddress": "415 Hoàng Văn Thụ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh",
+    "receptionLabel": "Đại tiệc 7 năm",
+    "receptionVenueName": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "receptionAddress": "415 Hoàng Văn Thụ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh"
+  },
+  "menu": {
+    "label": "Đại tiệc kỷ niệm 7 năm",
+    "title": "Cùng nâng ly",
+    "intro": "Nâng ly cho bảy năm đồng hành, cho những kết nối và giá trị hạnh phúc cùng lan tỏa.",
+    "courses": [
+      {
+        "course": "Hội tụ",
+        "name": "Gặp gỡ",
+        "description": "Những câu chuyện được nối dài khi những người đồng hành cùng trở về bên nhau."
+      },
+      {
+        "course": "Tôn vinh",
+        "name": "Tri ân",
+        "description": "Trân trọng mỗi sự gắn bó, mỗi đóng góp và những giá trị đã cùng vun đắp."
+      },
+      {
+        "course": "Vươn tầm",
+        "name": "Nâng ly",
+        "description": "Chúc mừng dấu mốc 7 năm và cùng đón chờ những hành trình phía trước."
+      }
+    ],
+    "note": "Thực đơn chi tiết sẽ được cập nhật. Quý vị có thể ghi chú nhu cầu ăn uống trong phần phản hồi."
+  },
+  "thingsToDo": {
+    "label": "Trước ngày đại tiệc",
+    "title": "Sẵn sàng hội ngộ",
+    "intro": "Một chút chuẩn bị để tận hưởng trọn vẹn ngày kỷ niệm 7 năm.",
+    "places": [
+      {
+        "tag": "Thư mời",
+        "name": "Lời mời dành riêng",
+        "description": "Kiểm tra thông tin trên thư mời và dự kiến tham dự.",
+        "distance": "Phản hồi thư mời"
+      },
+      {
+        "tag": "Lưu lịch",
+        "name": "Giữ lời hẹn",
+        "description": "Thứ Bảy, 05 tháng 12 năm 2026, từ 15:00 đến 21:00.",
+        "distance": "05.12.2026"
+      },
+      {
+        "tag": "Di chuyển",
+        "name": "Đến với Gala",
+        "description": "415 Hoàng Văn Thụ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh.",
+        "distance": "Hẹn ngày hội ngộ"
+      }
+    ]
+  },
+  "transport": {
+    "title": "Đường đến hội ngộ",
+    "subtitle": "TP. Hồ Chí Minh",
+    "cards": [
+      {
+        "title": "Điểm hẹn Gala",
+        "when": "05.12.2026",
+        "detail": "415 Hoàng Văn Thụ",
+        "note": "Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh. Sử dụng nút Chỉ đường tại phần thông tin địa điểm."
+      },
+      {
+        "title": "Sẵn sàng tham dự",
+        "when": "15:00 – 21:00",
+        "detail": "Đón tiếp tại địa điểm tổ chức",
+        "note": "Quý vị vui lòng làm theo hướng dẫn đón tiếp và gửi xe của Ban tổ chức tại Gala."
+      }
+    ]
+  },
+  "dressCode": {
+    "subtitle": "Gợi ý trang phục",
+    "men": "Nam",
+    "menCode": "Lịch thiệp",
+    "menDesc": "Vest, sơ mi hoặc trang phục công sở trang trọng.",
+    "women": "Nữ",
+    "womenCode": "Thanh lịch",
+    "womenDesc": "Trang phục công sở hoặc dạ tiệc thanh lịch.",
+    "note": "",
+    "title": "Trang phục",
+    "dressCodeLabel": "Trang trọng",
+    "description": "Gợi ý trang phục lịch thiệp, phù hợp với không gian đại tiệc. Sắc đỏ rượu, vàng champagne hoặc các gam trung tính sẽ hài hòa cùng buổi lễ."
+  },
+  "rsvp": {
+    "subtitle": "Hẹn gặp tại đại tiệc",
+    "title": "Phản hồi thư mời",
+    "confirmAttendance": "Cùng nhau hội ngộ",
+    "deadline": "Thứ Bảy, 05 tháng 12 năm 2026 · 15:00 – 21:00",
+    "thankYouTitle": "Trân trọng cảm ơn",
+    "thankYouDesc1": "Cảm ơn Quý vị đã phản hồi thư mời.",
+    "thankYouDesc2": "Trân trọng sự đồng hành của Quý vị.",
+    "thankYouVenue": "Trung tâm Hội nghị & Tiệc cưới Gala",
+    "thankYouSignature": "Ban tổ chức",
+    "addCalendar": "Lưu lịch đại tiệc",
+    "cantAttendNote": "Nếu có thay đổi, Quý vị vui lòng thông báo lại với Ban tổ chức.",
+    "declineTitle": "Trân trọng cảm ơn",
+    "declineDesc1": "Cảm ơn Quý vị đã chia sẻ dự kiến tham dự.",
+    "declineDesc2": "Mong được đồng hành cùng Quý vị trong những hoạt động sắp tới.",
+    "submitAnother": "Phản hồi lại",
+    "fullName": "Họ và tên khách mời *",
+    "fullNamePlaceholder": "Họ và tên",
+    "email": "Email *",
+    "emailPlaceholder": "Địa chỉ email",
+    "attending": "Quý vị dự kiến tham dự? *",
+    "accept": "Tôi dự kiến tham dự",
+    "decline": "Tôi chưa thể tham dự",
+    "guests": "Số người tham dự",
+    "guest": "Khách",
+    "guestsLabel": "Khách",
+    "dietary": {
+      "title": "Nhu cầu ăn uống",
+      "description": "Quý Cổ đông vui lòng ghi chú nhu cầu hỗ trợ về ăn uống:",
+      "glutenFree": "Không gluten",
+      "lactoseFree": "Không lactose",
+      "vegetarian": "Ăn chay",
+      "vegan": "Thuần chay",
+      "nutAllergy": "Dị ứng các loại hạt",
+      "fruitAllergy": "Dị ứng trái cây",
+      "otherLabel": "Nhu cầu khác:",
+      "otherPlaceholder": "Ghi chú dị ứng hoặc nhu cầu ăn uống…"
+    },
+    "message": "Ý kiến dành cho Ban tổ chức",
+    "messagePlaceholder": "Ý kiến hoặc nhu cầu hỗ trợ…",
+    "sending": "Đang ghi nhận…",
+    "send": "Lưu phản hồi xem thử",
+    "mealLabel": "Nhu cầu ăn uống *",
+    "mealPlaceholder": "Chọn nhu cầu",
+    "mealMeat": "Thực đơn thông thường",
+    "mealFish": "Thực đơn cá",
+    "mealVegan": "Thuần chay",
+    "mealVegetarian": "Ăn chay",
+    "mealGluten": "Không gluten",
+    "mealAllergies": "Dị ứng",
+    "allergiesLabel": "Dị ứng / nhu cầu hỗ trợ",
+    "allergiesPlaceholder": "Ghi chú nhu cầu ăn uống…",
+    "companionsTitle": "Người đi cùng",
+    "companionsDescription": "Việc tham dự cùng người đi kèm thực hiện theo hướng dẫn của Ban tổ chức.",
+    "addAdult": "Thêm người lớn",
+    "addChild": "Thêm trẻ em",
+    "adultsCount": "Người lớn",
+    "childrenCount": "Trẻ em",
+    "adultLabel": "Người lớn",
+    "childLabel": "Trẻ em",
+    "companionNamePlaceholder": "Họ và tên",
+    "companionAllergiesPlaceholder": "Nhu cầu hỗ trợ (nếu có)",
+    "validationPrimaryMeal": "Vui lòng chọn nhu cầu ăn uống",
+    "validationCompanion": "Vui lòng nhập đủ thông tin người đi cùng"
+  },
+  "travel": {
+    "subtitle": "Thông tin tham dự",
+    "title": "Di chuyển & lưu trú",
+    "description": "Thông tin sẽ được cập nhật.",
+    "whereToStay": "Lưu trú",
+    "gettingThere": "Di chuyển",
+    "byAir": "Đường hàng không",
+    "byAirDesc": "Thông tin sẽ được cập nhật.",
+    "byCar": "Đường bộ",
+    "byCarDesc": "Thông tin sẽ được cập nhật.",
+    "thingsToDo": "Chuẩn bị tham dự",
+    "thingsToDoDesc": "Theo dõi các thông báo từ Ban tổ chức.",
+    "attractions": [],
+    "questions": "Cần hỗ trợ?",
+    "questionsDesc": "Đầu mối liên hệ sẽ được công bố sau.",
+    "hotels": []
+  },
+  "welcome": {
+    "title": "Trân trọng kính mời",
+    "description": "Trân trọng kính mời Quý vị cùng hội ngộ tại Tiệc sinh nhật 7 năm – Liên minh Cộng đồng Affiliate Thực Chiến."
+  },
+  "faq": {
+    "preTitle": "Thông tin dành cho khách mời",
+    "title": "Một vài giải đáp",
+    "items": [
+      {
+        "question": "Buổi tiệc diễn ra khi nào?",
+        "answer": "Thứ Bảy, 05 tháng 12 năm 2026, từ 15:00 đến 21:00 (giờ Việt Nam)."
+      },
+      {
+        "question": "Địa điểm tổ chức ở đâu?",
+        "answer": "Trung tâm Hội nghị & Tiệc cưới Gala, 415 Hoàng Văn Thụ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh. Quý vị có thể mở bản đồ bằng nút Chỉ đường trong thư."
+      },
+      {
+        "question": "Nên chuẩn bị trang phục thế nào?",
+        "answer": "Quý vị có thể chọn trang phục lịch thiệp, phù hợp với không gian đại tiệc. Sắc đỏ rượu, vàng champagne hoặc các gam trung tính là gợi ý phối màu."
+      }
+    ]
+  },
+  "footer": {
+    "madeWith": "Trân trọng",
+    "forOurDay": "Hội tụ – Tôn vinh – Vươn tầm",
+    "by": "từ"
+  },
+  "extras": {
+    "tagline": "Trân trọng kính mời\nNguyễn Phương Duy\ncùng hội tụ tại đại tiệc kỷ niệm 7 năm\nLiên minh Cộng đồng Affiliate Thực Chiến",
+    "countdownTitle": "Hẹn ngày hội ngộ",
+    "countdownSubtitle": "Thứ Bảy, 05 tháng 12 năm 2026",
+    "countdownMessage": "Hành trình 7 năm kiến tạo và lan tỏa giá trị hạnh phúc.\nHội tụ – Tôn vinh – Vươn tầm.",
+    "daysLabel": "Ngày",
+    "hoursLabel": "Giờ",
+    "minutesLabel": "Phút",
+    "glimpseTitle": "Khoảnh khắc",
+    "journeyTitle": "Bảy năm đồng hành",
+    "orderTitle": "Một ngày đáng nhớ",
+    "orderSubtitle": "Hội tụ – Tôn vinh – Vươn tầm",
+    "orderEvents": [
+      {
+        "title": "Tiệc sinh nhật 7 năm",
+        "phrase": "Trung tâm Hội nghị & Tiệc cưới Gala"
+      },
+      {
+        "title": "Hội tụ – Tôn vinh – Vươn tầm",
+        "phrase": "15:00 – 21:00"
+      }
+    ],
+    "eventSubtitle": "Hẹn ngày hội ngộ",
+    "eventTitle": "Thời gian & địa điểm",
+    "ceremonyLabel": "Tiệc sinh nhật 7 năm",
+    "ceremonyTimePrefix": "Thời gian",
+    "openMaps": "Chỉ đường",
+    "addCalendar": "Lưu lịch"
+  }
+}

@@ -1,0 +1,8 @@
+/* The film hands its closed velvet directly to the permanent hero curtains. */
+.shell.opening .cinematic-stage {
+  animation: none;
+}
+#motion-intro {
+  object-fit: fill;
+  background: #340912;
+}

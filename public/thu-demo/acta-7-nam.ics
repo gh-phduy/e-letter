@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Acta//Anniversary Invitation//VI
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:acta-7-nam-20261205@acta.local
+DTSTAMP:20261126T112803Z
+DTSTART:20261205T080000Z
+DTEND:20261205T140000Z
+SUMMARY:Tiệc sinh nhật 7 năm – Liên minh Cộng đồng Affiliate T
+ hực Chiến
+LOCATION:Trung tâm Hội nghị & Tiệc cưới Gala\, 415 Hoàng Văn Th
+ ụ\, phường Tân Sơn Hòa\, Thành phố Hồ Chí Minh
+DESCRIPTION:Hành trình 7 năm kiến tạo và lan tỏa giá trị hạn
+ h phúc\nHội tụ – Tôn vinh – Vươn tầm
+END:VEVENT
+END:VCALENDAR

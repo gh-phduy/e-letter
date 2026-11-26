@@ -1,0 +1,206 @@
+/* One real pair stays attached to the cover, from closed velvet to gathered sides. */
+.hero-curtain-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 70;
+  overflow: hidden;
+  pointer-events: none;
+  transform-origin: center top;
+}
+.hero-curtain-panel {
+  position: absolute;
+  top: -3%;
+  bottom: -3%;
+  width: 50.5%;
+  background: #510c1d;
+}
+.hero-curtain-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      #18010677,
+      transparent 40%,
+      #efc28212 85%,
+      #17030788
+    ),
+    url('../motion/curtain-velvet-v1.webp');
+  background-size: 100% 100%;
+  background-position: center;
+}
+.hero-curtain-panel::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0.56%;
+  background: linear-gradient(#80602e, #f2d79d 45%, #916124);
+  opacity: 0;
+}
+.hero-curtain-left {
+  left: 0;
+  transform-origin: left top;
+  transform: scaleX(0.24);
+  clip-path: polygon(0 0, 100% 0, 70% 15%, 38% 30%, 28% 50%, 24% 100%, 0 100%);
+}
+.hero-curtain-right {
+  right: 0;
+  transform-origin: right top;
+  transform: scaleX(0.24);
+  clip-path: polygon(
+    100% 0,
+    0 0,
+    30% 15%,
+    62% 30%,
+    72% 50%,
+    76% 100%,
+    100% 100%
+  );
+}
+.hero-curtain-right::before {
+  transform: scaleX(-1);
+}
+.hero-curtain-left::after {
+  right: 0.56%;
+}
+.hero-curtain-right::after {
+  left: 0.56%;
+}
+.hero-curtain-light {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(
+    ellipse at 50% 45%,
+    #ffedb2bb 0,
+    #e6b85c66 20%,
+    transparent 68%
+  );
+}
+.awaiting-open .hero-curtain-stage {
+  transform: scaleY(var(--curtain-closed-y, 1));
+  pointer-events: auto;
+}
+.awaiting-open .hero-curtain-left {
+  transform: scaleX(1);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 15%,
+    100% 30%,
+    100% 50%,
+    100% 100%,
+    0 100%
+  );
+}
+.awaiting-open .hero-curtain-right {
+  transform: scaleX(1);
+  clip-path: polygon(100% 0, 0 0, 0 15%, 0 30%, 0 50%, 0 100%, 100% 100%);
+}
+.awaiting-open .hero-curtain-panel::after {
+  opacity: 0.65;
+}
+.awaiting-open,
+.curtain-opening {
+  overflow-y: hidden;
+}
+.curtain-opening .hero-curtain-stage {
+  animation: hero-curtain-height 1.7s cubic-bezier(0.3, 0, 0.15, 1) both;
+  pointer-events: auto;
+}
+.curtain-opening .hero-curtain-left {
+  animation: hero-curtain-left 1.7s cubic-bezier(0.3, 0, 0.15, 1) both;
+}
+.curtain-opening .hero-curtain-right {
+  animation: hero-curtain-right 1.7s cubic-bezier(0.3, 0, 0.15, 1) both;
+}
+.curtain-opening .hero-curtain-panel {
+  will-change: transform, clip-path;
+}
+.curtain-opening .hero-curtain-panel::after {
+  animation: hero-curtain-trim 1.1s ease both;
+}
+.curtain-opening .hero-curtain-light {
+  animation: hero-curtain-light 1.4s ease both;
+}
+@keyframes hero-curtain-height {
+  from {
+    transform: scaleY(var(--curtain-closed-y, 1));
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes hero-curtain-left {
+  from {
+    transform: scaleX(1);
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% 15%,
+      100% 30%,
+      100% 50%,
+      100% 100%,
+      0 100%
+    );
+  }
+  to {
+    transform: scaleX(0.24);
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      70% 15%,
+      38% 30%,
+      28% 50%,
+      24% 100%,
+      0 100%
+    );
+  }
+}
+@keyframes hero-curtain-right {
+  from {
+    transform: scaleX(1);
+    clip-path: polygon(100% 0, 0 0, 0 15%, 0 30%, 0 50%, 0 100%, 100% 100%);
+  }
+  to {
+    transform: scaleX(0.24);
+    clip-path: polygon(
+      100% 0,
+      0 0,
+      30% 15%,
+      62% 30%,
+      72% 50%,
+      76% 100%,
+      100% 100%
+    );
+  }
+}
+@keyframes hero-curtain-trim {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes hero-curtain-light {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-curtain-stage,
+  .hero-curtain-panel,
+  .hero-curtain-panel::after,
+  .hero-curtain-light {
+    animation: none !important;
+  }
+}
