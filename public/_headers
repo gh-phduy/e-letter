@@ -1,0 +1,35 @@
+/thu-demo/gala-lite.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/thu-demo/gala-lite.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/thu-demo/seating.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thu-demo/seating.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thu-demo/seating-seed.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thu-demo/maison/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/thu-demo/motion/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/thu-demo/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thu-demo/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/config.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/tao-thu/*
+  Cache-Control: public, max-age=0, must-revalidate

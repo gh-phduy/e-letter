@@ -285,24 +285,22 @@ module.exports = function applyEventContent(c, event, recipientName) {
   });
   set('faq', {
     preTitle: 'Thông tin dành cho khách mời',
-    title: 'Một vài giải đáp',
+    title: 'Một vài lưu ý nhỏ',
     items: [
       {
-        question: 'Buổi tiệc diễn ra khi nào?',
-        answer: event.dayLabel + ', từ 15:00 đến 21:00 (giờ Việt Nam).',
+        question: 'Đón tiếp và gửi xe tại Gala như thế nào?',
+        answer:
+          'Khu vực đón tiếp mở cửa từ 15:00 tại sảnh chính. Quý vị vui lòng làm theo hướng dẫn của đội ngũ điều phối và nhân viên bãi xe tại Gala để di chuyển thuận tiện.',
       },
       {
-        question: 'Địa điểm tổ chức ở đâu?',
+        question: 'Có thể đăng ký đi cùng người thân hoặc cộng sự không?',
         answer:
-          event.venue +
-          ', ' +
-          event.address +
-          '. Quý vị có thể mở bản đồ bằng nút Chỉ đường trong thư.',
+          'Thư mời được gửi đích danh nhằm đảm bảo sắp xếp chỗ ngồi chu đáo. Nếu có nhu cầu đi cùng khách mời bổ sung, Quý vị vui lòng ghi chú trong phần Phản hồi thư mời để Ban tổ chức xác nhận.',
       },
       {
-        question: 'Nên chuẩn bị trang phục thế nào?',
+        question: 'Nếu thay đổi kế hoạch tham dự thì cập nhật ra sao?',
         answer:
-          'Quý vị có thể chọn trang phục lịch thiệp, phù hợp với không gian đại tiệc. Sắc đỏ rượu, vàng champagne hoặc các gam trung tính là gợi ý phối màu.',
+          'Quý vị có thể thông báo lại cho đầu mối Ban tổ chức Liên minh Cộng đồng Affiliate Thực Chiến trước ngày diễn ra sự kiện để được hỗ trợ kịp thời.',
       },
     ],
   });

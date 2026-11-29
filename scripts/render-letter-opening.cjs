@@ -346,6 +346,10 @@ async function render(W, H, name, assets) {
   );
   const ffmpeg = process.argv[2];
   if (!ffmpeg) throw Error('Pass an ffmpeg executable path');
+  const useOpenH264 = process.argv.includes('--openh264');
+  const codecArgs = useOpenH264
+    ? ['-c:v', 'libopenh264', '-b:v', '4200k', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']
+    : ['-c:v', 'libx264', '-threads', '2', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-profile:v', 'high', '-level', '4.2'];
   const encoder = spawn(
     ffmpeg,
     [
@@ -362,22 +366,7 @@ async function render(W, H, name, assets) {
       '-i',
       'pipe:0',
       '-an',
-      '-c:v',
-      'libx264',
-      '-threads',
-      '2',
-      '-preset',
-      'medium',
-      '-crf',
-      '21',
-      '-pix_fmt',
-      'yuv420p',
-      '-movflags',
-      '+faststart',
-      '-profile:v',
-      'high',
-      '-level',
-      '4.2',
+      ...codecArgs,
       path.join(output, name + '.mp4'),
     ],
     { stdio: ['pipe', 'ignore', 'pipe'], windowsHide: true },
